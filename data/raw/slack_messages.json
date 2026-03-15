@@ -1,0 +1,962 @@
+[
+  {
+    "id": "03ea0906-c0ef-4b14-9704-f0f87b7b1669",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-12-15T08:00:00.729675",
+    "text": "Q4 pipeline is looking amazing. Tom Bradley is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "e8b1f76f-015e-4c49-a532-6c48930b821f",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-11-17T15:00:00.729675",
+    "text": "Huge thanks to Nina Petrov \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "3d52243a-c982-47dd-bdcb-35c3bbdd70ce",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-02T14:00:00.729675",
+    "text": "Q3 pipeline is looking amazing. Nina Petrov is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "97703275-d0d5-41e4-b8e4-72b9c9c0c482",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-02-26T10:00:00.729675",
+    "text": "Q3 pipeline is looking amazing. Elena Rodriguez is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "7ba62184-3416-4842-a079-b706cab91fbf",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-02-25T03:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "e0f5d1cb-99e7-43b9-a286-00a35a82c50f",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-01-30T04:00:00.729675",
+    "text": "Just saw the Project Atlas metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "4251676b-16b3-40db-9690-302644aa5605",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-11-04T03:00:00.729675",
+    "text": "Just saw the Nexus Platform metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "0da18e24-167f-42ce-b468-679811862f02",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-16T07:00:00.729675",
+    "text": "Not happy with how the client meeting went. We need to do better.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "07d32260-a7ae-4d45-bca7-0e51e29017f0",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-14T08:00:00.729675",
+    "text": "Hey Elena Rodriguez, can you share the latest Fusion Analytics deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "9b3b92e5-04e9-41f7-9b9f-9bfad3d7b443",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-01-25T02:00:00.729675",
+    "text": "Shoutout to Tom Bradley for helping debug the Tableau issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "982cc760-11f6-433e-a2f7-d0b3cdc1b712",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-01-07T10:00:00.729675",
+    "text": "Hey Nina Petrov, can you share the latest Project Orion deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "726fa24e-8717-46f8-8add-7103d1823836",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-23T13:00:00.729675",
+    "text": "Just saw the DataBridge Migration metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "e9bcc4bc-cf4b-4551-a31c-ce2fd0fb997b",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-12-14T11:00:00.729675",
+    "text": "Hey Robert Walsh, can you share the latest Phoenix Relaunch deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4824e9a9-bbe2-497a-8b20-94ee41162424",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2026-01-12T08:00:00.729675",
+    "text": "FYI the Phoenix Relaunch PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "2e8662dd-9574-47a7-b238-208fbc17266b",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-09-30T14:00:00.729675",
+    "text": "Not happy with how the client meeting went. We need to do better.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "f4351a93-b365-4fdc-92b1-b1c085d60d74",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-12-30T02:00:00.729675",
+    "text": "Huge thanks to Mei-Lin Zhang \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "f9f3fb3b-4c8c-4f99-9981-038b0c8e582e",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-09-29T09:00:00.729675",
+    "text": "Shoutout to Marcus Thompson for helping debug the AWS Lambda issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "557d7140-c0d9-44bf-b1f5-afce02f981ae",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-21T03:00:00.729675",
+    "text": "burnout is real... the workload this quarter has been unsustainable \ud83d\ude14",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "fb21b67a-e2d7-4322-a442-0aec79a542cd",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2026-01-31T05:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ecf16b95-29d6-4a3a-89ad-89de10db805d",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2026-03-01T09:00:00.729675",
+    "text": "Not happy with how the client meeting went. We need to do better.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "31fce744-a11d-4928-90eb-9cd484d52252",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-11-01T11:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "5d5efd12-ee85-46f7-8767-c23c02751b26",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-12-07T09:00:00.729675",
+    "text": "Shoutout to Marcus Thompson for helping debug the Tableau issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "139164ed-a699-4093-a7ac-1c58727c08ce",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-11-17T15:00:00.729675",
+    "text": "Shoutout to Marcus Thompson for helping debug the Slack issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "cdbb7cd4-84f1-414d-9a9d-e49da7565b4a",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-02-01T09:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "b1280862-caca-4031-80eb-cdd1e0459117",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-12-30T07:00:00.729675",
+    "text": "Just saw the Nexus Platform metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "1fc3e38d-3bb9-4f02-b257-a43653261543",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-03-05T01:00:00.729675",
+    "text": "FYI the CloudShift PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "63b8d6fb-c22b-4b8c-b538-116b8b43db50",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-12-14T04:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "2bf7db94-42f9-4814-b7cd-28455403fde8",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-03-07T11:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4603e494-f21d-43c7-808b-82d05caab14e",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2026-01-09T06:00:00.729675",
+    "text": "The Sales team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "678d77ab-6c72-4fbf-bced-3185b774b37e",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-25T06:00:00.729675",
+    "text": "FYI the Fusion Analytics PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "e6e3efc1-9bcf-4a03-978d-1640fbaa5fcc",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-01-19T04:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "38a29d99-8e14-4595-8e4b-bc1e1e0d0b35",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-11-20T07:00:00.729675",
+    "text": "The Sales team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "dd882994-c55f-44b2-b8f1-daac4674b74f",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-12-10T12:00:00.729675",
+    "text": "Really frustrated with the Fusion Analytics delays. We need to talk.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "0026f00d-1518-48f0-adc2-dce4d38380f0",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2026-03-05T14:00:00.729675",
+    "text": "Huge thanks to James O'Brien \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "4d1bff1d-2b6b-4038-b458-cb80846ebbda",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-10-14T01:00:00.729675",
+    "text": "Just saw the Nexus Platform metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "f91e1600-36f3-47f4-9a8f-cb3744924785",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-01-18T13:00:00.729675",
+    "text": "Q1 pipeline is looking amazing. Tom Bradley is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "8f9214c7-d7e5-4dad-87b6-151be86dfc1e",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2026-03-03T04:00:00.729675",
+    "text": "Anyone else having issues with JIRA? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "b6f83a46-58d5-4b63-9529-9049cb91f020",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-02-11T06:00:00.729675",
+    "text": "Anyone else having issues with Tableau? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "56f9ff14-117b-4890-b1f6-b92effb0568e",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2026-02-17T07:00:00.729675",
+    "text": "FYI the Phoenix Relaunch PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "8927d293-6af1-446a-a679-bce2b0a7c0a0",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-11-17T11:00:00.729675",
+    "text": "The Finance team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "fa25cae1-4b3a-40d3-b7c7-c3ad507af1fd",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-09-18T05:00:00.729675",
+    "text": "Shoutout to Elena Rodriguez for helping debug the Slack issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "7caa4b09-f735-43f7-a78f-0967056112b5",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-12-23T11:00:00.729675",
+    "text": "Q3 pipeline is looking amazing. Mei-Lin Zhang is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "b2095478-8f53-4d43-be19-e228b389c7ac",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-11-07T04:00:00.729675",
+    "text": "Reminder: Leadership all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "7afbf566-381c-4b33-9178-65b10aa0ca7c",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-01-25T05:00:00.729675",
+    "text": "Anyone else having issues with ServiceNow? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4acdcb81-fd41-4a54-bd26-831a3141f1b3",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-02-20T14:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4c3da7bc-4472-447a-804a-3b193fbd1a14",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-01-05T14:00:00.729675",
+    "text": "Q4 pipeline is looking amazing. James O'Brien is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "e6a082b8-584c-437d-a177-0e9ba1c1edde",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-12-11T05:00:00.729675",
+    "text": "Reminder: Engineering all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "982522c9-1a8f-49fd-86d6-0fc684967c36",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-12-12T07:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "645dcf04-c61c-4e1d-be96-199856a530f0",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-11-16T11:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "bc8db409-31b0-4be8-a9d2-a1db4099f0fb",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-01-29T14:00:00.729675",
+    "text": "Just saw the Nexus Platform metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "3a329dbf-3b5f-4479-9aaf-1c19f7ac578a",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-11-14T13:00:00.729675",
+    "text": "Just saw the DataBridge Migration metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "b4a9b36b-137d-4117-b5ac-09fafcedcb4d",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-12-31T15:00:00.729675",
+    "text": "The Sales team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "ee7d218b-097b-44ad-b112-5916eced87f8",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-04T03:00:00.729675",
+    "text": "FYI the Nexus Platform PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "1d0437e5-91c2-4e26-8e61-af2275776f6c",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-09-20T08:00:00.729675",
+    "text": "Just saw the Project Titan metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "daf77c6c-65d5-4a3e-981c-31441268a401",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-11-19T07:00:00.729675",
+    "text": "Huge thanks to Fatima Al-Hassan \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "6a68189f-d112-436f-a58d-ce322c60d2fe",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2026-03-06T04:00:00.729675",
+    "text": "FYI the Nexus Platform PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d8c27952-402e-42c1-a07e-ddd921e5ff9f",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-02-24T01:00:00.729675",
+    "text": "Really frustrated with the CloudShift delays. We need to talk.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "82807b15-4af8-49a4-92e9-7983a2473c6f",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-15T06:00:00.729675",
+    "text": "Shoutout to Fatima Al-Hassan for helping debug the ServiceNow issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "bc924519-02a2-4cee-8d9c-21aefc52ea0e",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-10-03T11:00:00.729675",
+    "text": "Anyone else having issues with Confluent Kafka? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4e5c04aa-5cd1-465e-bbf4-84a54f5f2706",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-02-28T14:00:00.729675",
+    "text": "Not happy with how the client meeting went. We need to do better.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "adcf2f49-4668-4450-b327-f2de1430e486",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-05T14:00:00.729675",
+    "text": "FYI the Fusion Analytics PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "b2badf69-a62a-4920-9886-85c102bab8e1",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-11-02T09:00:00.729675",
+    "text": "Shoutout to Marcus Thompson for helping debug the AWS Lambda issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "92a4f9a2-3c0e-4137-a2f0-444c62267fff",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-09-25T05:00:00.729675",
+    "text": "Anyone else having issues with ServiceNow? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "9c132142-3319-477c-b9bc-8ad51cdc2f41",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-28T10:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "f4e4855c-bd60-4896-ac71-45e76c4e6ca8",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-01-29T01:00:00.729675",
+    "text": "The JIRA is broken again... third time this week \ud83d\ude24",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "7d96d61d-f135-41c2-8055-8787301e5cae",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-12-28T09:00:00.729675",
+    "text": "Q4 pipeline is looking amazing. David Kim is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "9479e1f3-3870-46bc-96d5-fbd35e11e1c5",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-03-03T01:00:00.729675",
+    "text": "Reminder: Sales all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ccaa9da6-8ce8-4c78-8e55-0474c25b3964",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-15T05:00:00.729675",
+    "text": "Reminder: Operations all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "351910c9-0ebc-47a0-9fe1-10308526555f",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-09-19T02:00:00.729675",
+    "text": "Hey James O'Brien, can you share the latest DataBridge Migration deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "774f5043-a368-490f-8557-1c57830c3a05",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-04T06:00:00.729675",
+    "text": "Anyone else having issues with Slack? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "8f6b0fc4-6a98-4114-8b24-e5f5990ab6a1",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-02-10T03:00:00.729675",
+    "text": "Reminder: HR all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d2360f90-7fc9-4942-8fe8-4654bab5c154",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-24T12:00:00.729675",
+    "text": "Anyone else having issues with Confluent Kafka? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "c0f44ab8-596e-4713-b7f9-ab1c85975959",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2026-01-17T03:00:00.729675",
+    "text": "The Leadership team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "627eed1b-c47c-47ca-8f60-f82ba57adad1",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-01-07T14:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "1952fd36-272d-4523-96e2-58f54085391d",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-01-07T07:00:00.729675",
+    "text": "Anyone else having issues with Slack? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "0635b5ba-7042-4597-bf22-c0d11c0ee4dd",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-11-07T15:00:00.729675",
+    "text": "This process is way too slow. We're losing deals because of HR bottlenecks.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "2623fc0f-5afb-4900-8395-8492d7e0650c",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-03-04T14:00:00.729675",
+    "text": "Anyone else having issues with JIRA? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "af0ded1a-d7d8-4a19-95f7-c5416f094766",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-02-14T11:00:00.729675",
+    "text": "Shoutout to Fatima Al-Hassan for helping debug the Snowflake issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "3908508e-e2ba-43dd-9c97-923dbdf7d523",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-10-28T11:00:00.729675",
+    "text": "FYI the Project Titan PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "34f754ab-977b-449f-a414-fc581ac35613",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-31T09:00:00.729675",
+    "text": "Q1 pipeline is looking amazing. Fatima Al-Hassan is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "447ace1a-f6b9-4042-bb41-4829c48f3934",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-11-15T12:00:00.729675",
+    "text": "Shoutout to Sarah Chen for helping debug the JIRA issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "99f9e1af-326d-477d-a075-06897971020e",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-02-04T06:00:00.729675",
+    "text": "Shoutout to Marcus Thompson for helping debug the AWS Lambda issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "a4690f6f-aefb-421f-831e-ace9b189ec73",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-01T14:00:00.729675",
+    "text": "Hey David Kim, can you share the latest DataBridge Migration deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ec0b17d2-13ee-4101-9cd5-b500ae78bc3c",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-12-31T02:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "a59ea847-9a29-422c-a828-48ad9d88d3ed",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-10-12T14:00:00.729675",
+    "text": "Reminder: HR all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "6fa723db-4636-48d4-8031-d0924cdf6801",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-11-05T05:00:00.729675",
+    "text": "burnout is real... the workload this quarter has been unsustainable \ud83d\ude14",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "4aa6b4b0-e6f0-409c-956e-2bc5eb76d45d",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-01-08T01:00:00.729675",
+    "text": "The HR team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "bb85b775-2aeb-4a48-a63f-5aa968cdb07c",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-03-11T11:00:00.729675",
+    "text": "Huge thanks to Marcus Thompson \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "eb6a5346-5314-468e-98dc-22bc3cef53a7",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-02-11T03:00:00.729675",
+    "text": "FYI the Project Titan PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "5f5cda25-c0ad-4d0b-a1af-13c2ae3b0ff7",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-03-13T04:00:00.729675",
+    "text": "FYI the Horizon Initiative PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "c46db313-c1e7-45f1-8a7a-aaf966ed14dc",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-22T15:00:00.729675",
+    "text": "Just saw the Project Lighthouse metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "8b33b211-9885-46ef-93eb-629efc74f5bc",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-12-20T15:00:00.729675",
+    "text": "Hey Nina Petrov, can you share the latest Phoenix Relaunch deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ee04a881-567d-4733-9cd3-06665a098d54",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-24T14:00:00.729675",
+    "text": "Hey Alex Johnson, can you share the latest Project Atlas deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ee80b3bb-77bc-45e5-a84e-0e26833c3e9f",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-11-13T03:00:00.729675",
+    "text": "Not happy with how the client meeting went. We need to do better.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "ccdf697c-a763-4276-af52-ccb8e031172f",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-02-20T02:00:00.729675",
+    "text": "Hey Robert Walsh, can you share the latest Project Lighthouse deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "a5197dfb-ee98-4925-af93-aa12f40d425a",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2026-01-16T10:00:00.729675",
+    "text": "Just saw the Fusion Analytics metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "d12dea5d-a0a8-41e1-a4b5-eb0030e80d18",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-31T05:00:00.729675",
+    "text": "Just saw the Project Orion metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "0c9e3ca8-42c6-4a80-ac11-1c50abb661b7",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-16T01:00:00.729675",
+    "text": "Reminder: Finance all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ba4b9c6a-ddd1-4395-8134-77916f759baa",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-01-05T10:00:00.729675",
+    "text": "Huge thanks to Elena Rodriguez \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "be4bb272-808d-41fe-b349-9c6d3bf370f8",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-11-12T12:00:00.729675",
+    "text": "This process is way too slow. We're losing deals because of Operations bottlenecks.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "9dba8006-bea2-4421-a1cc-14ae3965a652",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-01-04T12:00:00.729675",
+    "text": "Shoutout to Sarah Chen for helping debug the AWS Lambda issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "e012488b-abe5-4cb4-a8c6-cd269280cb9f",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-02-21T11:00:00.729675",
+    "text": "This process is way too slow. We're losing deals because of Engineering bottlenecks.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "d2e13b75-cca6-4c18-9713-c80aa6636302",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2026-01-06T07:00:00.729675",
+    "text": "Huge thanks to Marcus Thompson \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "bd66d3f7-dfd9-41ba-8abc-9f5fe65877dd",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-09-27T07:00:00.729675",
+    "text": "The JIRA is broken again... third time this week \ud83d\ude24",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "e3eebbc1-fb7f-45f5-b9af-dbc09188622a",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-12-12T01:00:00.729675",
+    "text": "Anyone else having issues with JIRA? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "22aa9a4b-e54c-4769-a3eb-7b6b2268074a",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-10-11T08:00:00.729675",
+    "text": "Just saw the CloudShift metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "04a58f9a-06c1-4ad1-b53a-f2baaa8edcf3",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-10-03T02:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d91f20cb-6d13-449f-bb35-d3a361880f78",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-19T04:00:00.729675",
+    "text": "Huge thanks to Alex Johnson \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "a5b0e52b-81cc-49dc-87da-41d4fbdd5753",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-02-24T11:00:00.729675",
+    "text": "The Sales team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "38719f8b-9d83-4edc-bb10-b91732d0a2a4",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-09-24T08:00:00.729675",
+    "text": "Just saw the Nexus Platform metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "eda91832-2411-41c3-9800-f8a5605661dd",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-11-11T15:00:00.729675",
+    "text": "Hey Alex Johnson, can you share the latest Nexus Platform deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "a586dac8-8ebf-411b-a1cc-c5c8f0447cd8",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-02-18T03:00:00.729675",
+    "text": "Reminder: Leadership all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4ac2e85d-266e-44b5-af74-99f6c8708e43",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-09-27T08:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "646dd8d4-5a0b-44c7-8d52-a38de0318071",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2026-03-07T05:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "da70f7fb-6f4d-4ea4-bdae-4cc97981afec",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-03-11T02:00:00.729675",
+    "text": "Huge thanks to Alex Johnson \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "a4d4289c-8f19-4d0e-96c8-95c4a7130fc4",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-11-13T06:00:00.729675",
+    "text": "Anyone else having issues with Slack? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4068b51a-88fc-4c09-b606-038c52e393f6",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-10-07T07:00:00.729675",
+    "text": "Anyone else having issues with ServiceNow? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "756dd5b9-4baa-438b-a1b0-8e8d3548e9a9",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-09-22T14:00:00.729675",
+    "text": "This process is way too slow. We're losing deals because of HR bottlenecks.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "8c4fd78e-8e07-490f-b414-947382914d68",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-01-11T03:00:00.729675",
+    "text": "burnout is real... the workload this quarter has been unsustainable \ud83d\ude14",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "ac74d3ff-43e0-4195-820b-cd7774a8a9d6",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-12-21T08:00:00.729675",
+    "text": "Reminder: Sales all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  }
+]

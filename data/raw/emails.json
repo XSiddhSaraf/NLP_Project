@@ -1,0 +1,642 @@
+[
+  {
+    "id": "0cc1b39d-06de-46cf-b992-b7430bbb034a",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2026-01-15T01:00:00.728003",
+    "text": "Thanks everyone for the heroic effort on the deadline. This team consistently goes above and beyond.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "22a66159-f10a-41f1-bb6a-f08a11f479a5",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2026-01-12T01:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d2b44587-3bcc-4a26-9512-ee122596692d",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2025-11-03T08:00:00.728003",
+    "text": "The Nexus Platform launch went exceptionally well! The team delivered outstanding results and Yuki Tanaka did a phenomenal job leading the initiative.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "270cbb99-5b5a-4fc1-a874-ea5d03a51038",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2025-12-16T10:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "167f07d2-8a11-4fa6-9fc2-1c03dfe2086c",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2025-12-21T08:00:00.728003",
+    "text": "ESCALATION: Marcus Thompson flagged a compliance risk in the Project Atlas workflow. Stop all releases until reviewed.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "e5ec484a-d799-4e61-bf16-f0b754040ecd",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-10-05T08:00:00.728003",
+    "text": "Very disappointed with Q1 sales performance \u2014 36% below target. Root cause analysis needed this week.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "d80be472-ce8c-4800-9ebf-b7322d573c80",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2026-02-10T06:00:00.728003",
+    "text": "Congratulations to the Operations team for exceeding their Q3 targets by 45%. Keep up the brilliant work!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "3b770089-f475-4661-b569-21843df9fc52",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-10-01T02:00:00.728003",
+    "text": "New documentation for the Phoenix Relaunch API has been published to the internal wiki. Check it out.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "3f07cacb-4555-4f73-be16-f35f609580a5",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2026-02-23T10:00:00.728003",
+    "text": "Sharing the latest status update on Phoenix Relaunch. We're tracking to plan with 45% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "c52c0a40-6661-4d9c-8a82-b9b49ef62be4",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2026-01-07T07:00:00.728003",
+    "text": "Thanks everyone for the heroic effort on the deadline. This team consistently goes above and beyond.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "6224e09a-d568-4b0e-a2a6-6975d849d66f",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2026-02-21T07:00:00.728003",
+    "text": "The Q4 budget review meeting is scheduled for next Monday at 10 AM EST. All department heads please attend.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d911761a-c344-4262-a3e7-c18818181cad",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2026-03-03T11:00:00.728003",
+    "text": "Great collaboration between HR and Sales this sprint. Morale is high and productivity has significantly improved.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "fe7e3e99-3aa5-4edf-8e35-5bf7ea4b7f2c",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-10-11T07:00:00.728003",
+    "text": "New documentation for the Project Atlas API has been published to the internal wiki. Check it out.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "352f2e09-5b81-4378-b2af-b69c730671ea",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-12-02T10:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d47b9ed4-16a5-4ece-bb62-9a55ded8b5fa",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2026-01-29T11:00:00.728003",
+    "text": "The Fusion Analytics pilot results are in \u2014 42% efficiency gain confirmed. Ready to scale to all regions.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "d533f6fb-1dc6-40d8-8f20-29ea790fcac4",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-12-09T11:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 14, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d4d50b12-3a07-462e-bf23-871eb0ba7f37",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-11-26T05:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 21, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "09c577c4-d41b-4deb-8ad7-0b93707d2b70",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2026-02-14T04:00:00.728003",
+    "text": "The CloudShift pilot results are in \u2014 27% efficiency gain confirmed. Ready to scale to all regions.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "17de0e7e-2854-4097-bebc-6ddefd3519d6",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-09-26T03:00:00.728003",
+    "text": "The Nexus Platform pilot results are in \u2014 40% efficiency gain confirmed. Ready to scale to all regions.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "43c4584f-8934-428e-8cf1-7a384489c68d",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-10-15T06:00:00.728003",
+    "text": "FYI \u2014 Tom Bradley will be OOO from February 28, 2026 to February 08, 2026. Aisha Patel will be the point of contact during this period.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "8c4ff245-ae1b-4a9e-8c62-f90f39ad451d",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-11-16T08:00:00.728003",
+    "text": "Congratulations to the Engineering team for exceeding their Q2 targets by 37%. Keep up the brilliant work!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "caf80581-8f5b-44dc-ac29-69ce9976f98a",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-10-21T08:00:00.728003",
+    "text": "We missed the Project Orion deadline by 3 weeks and the client is furious. We need to own this and fix it fast.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "f4e4b918-3b4a-4584-8843-8b35b2f7d0a5",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-01-28T08:00:00.728003",
+    "text": "Thanks everyone for the heroic effort on the deadline. This team consistently goes above and beyond.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "9f2888b7-f93d-4137-9e46-a8f7125a3798",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-12-14T02:00:00.728003",
+    "text": "Excited to share that Robert Walsh closed the TechVision Inc deal worth $44M! Huge win for the Finance team.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "ee239ee2-569e-495d-b219-a2c10f0304fd",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-10-19T04:00:00.728003",
+    "text": "Reminder: the weekly Engineering sync has been moved to Thursday at 2 PM. Please update your calendars accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "3bc4009b-b57f-45b6-bb39-2240e1ae08b7",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2025-10-12T10:00:00.728003",
+    "text": "This is getting critical. The Project Orion delays are directly impacting our Q2 revenue commitments.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "bd2ee9b9-060d-4283-89a2-c0694ccba434",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2025-11-26T01:00:00.728003",
+    "text": "Thanks everyone for the heroic effort on the deadline. This team consistently goes above and beyond.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "265d540e-e4a1-4a47-8fd3-e03aa4aa2c10",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2026-02-07T07:00:00.728003",
+    "text": "Heads up: the Leadership team headcount plan for H2 is under final review by Leadership.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "0b914277-2e6b-44ad-b59b-437524394cbe",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-12-11T05:00:00.728003",
+    "text": "HIGH PRIORITY: Board presentation in 2 hours and the JIRA demo environment is broken. Fix urgent.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "a3ac6f06-805a-47a6-af2b-0bee040dc26e",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-01-15T06:00:00.728003",
+    "text": "URGENT: Production database is down. All hands on deck \u2014 Yuki Tanaka please jump on immediately.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "552c7f6e-b6da-4704-b3f2-e3ca6535c564",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2026-02-28T08:00:00.728003",
+    "text": "We missed the DataBridge Migration deadline by 3 weeks and the client is furious. We need to own this and fix it fast.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "8328b9ad-edb6-4152-803c-565603c3850d",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2026-02-27T11:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ffcb827d-9ed3-4ae6-8231-ae95e295e92b",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-12-27T02:00:00.728003",
+    "text": "Security audit revealed critical vulnerabilities in the Salesforce infrastructure. This is a P0 issue.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "4a05d9bb-31cc-458d-b1dc-4e8a9a4e3035",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-09-27T04:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 28, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "aecc1613-8936-4346-a80c-398d765db15c",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-10-22T02:00:00.728003",
+    "text": "Thanks everyone for the heroic effort on the deadline. This team consistently goes above and beyond.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "30a5b173-2587-470b-9a6c-8b0c58e010cb",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-11-19T02:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d4994335-ed86-47cd-9627-3e4e0dfca39d",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2025-10-09T06:00:00.728003",
+    "text": "Great collaboration between Sales and Marketing this sprint. Morale is high and productivity has significantly improved.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "39dd8a7b-5579-4bd0-9f47-9722c4afa96f",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2026-01-02T05:00:00.728003",
+    "text": "Heads up: the Operations team headcount plan for H1 is under final review by Leadership.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "37274a9f-b2fe-4d64-9e23-949662d211e6",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2026-03-13T04:00:00.728003",
+    "text": "Attached is the updated project brief for DataBridge Migration. Please review before Friday's standup meeting.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "b85a5f6d-7938-4205-86ec-c81d8ec15815",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-11-30T02:00:00.728003",
+    "text": "FYI \u2014 David Kim will be OOO from February 19, 2026 to February 19, 2026. Elena Rodriguez will be the point of contact during this period.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d65feb28-ca51-4aef-ab19-4997e419dd09",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-11-19T11:00:00.728003",
+    "text": "Budget overrun on Project Titan has reached 33% above forecast. Finance needs a full reconciliation by tomorrow.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "2387438a-f9a0-413d-b179-79d06fef79e7",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2026-01-18T02:00:00.728003",
+    "text": "FYI \u2014 Sarah Chen will be OOO from March 04, 2026 to February 24, 2026. Carlos Mendez will be the point of contact during this period.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "f960ec19-f459-4a20-854c-e82b82818a5c",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2025-11-18T09:00:00.728003",
+    "text": "Really impressed with the progress on Horizon Initiative. Q2 numbers are looking strong \u2014 revenue is up 35% YoY.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "8e38b0c4-1e1c-4344-99ab-0ec3e9e7af59",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-02-01T03:00:00.728003",
+    "text": "Great collaboration between Sales and Operations this sprint. Morale is high and productivity has significantly improved.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "dabb6629-8c23-45c1-919c-cd1ee1f678b6",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-12-04T02:00:00.728003",
+    "text": "The Q4 budget review meeting is scheduled for next Monday at 10 AM EST. All department heads please attend.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ff2aad0b-d9a9-4ece-91a9-a2de5f4d3f02",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-11-05T07:00:00.728003",
+    "text": "Great collaboration between Sales and Finance this sprint. Morale is high and productivity has significantly improved.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "36a618ea-3bf4-4954-84cb-81d22ceb962f",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2026-02-03T06:00:00.728003",
+    "text": "HIGH PRIORITY: Board presentation in 2 hours and the Snowflake demo environment is broken. Fix urgent.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "b878b11b-c599-4b48-8175-c64585f78a74",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-10-22T04:00:00.728003",
+    "text": "Reminder: the weekly Leadership sync has been moved to Thursday at 2 PM. Please update your calendars accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "45b45492-d689-4757-884d-4893eb4d544d",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-11-19T11:00:00.728003",
+    "text": "This is getting critical. The Project Lighthouse delays are directly impacting our Q3 revenue commitments.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "9e03a137-573d-4697-85cc-47705b47728a",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2026-01-04T04:00:00.728003",
+    "text": "FYI \u2014 Nina Petrov will be OOO from February 22, 2026 to February 14, 2026. Elena Rodriguez will be the point of contact during this period.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d347173b-ed0f-4818-a150-675af4cb4f35",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-11-26T02:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "7abdde29-0ae9-4d51-80c3-3d65802243af",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-10-17T07:00:00.728003",
+    "text": "Sharing the latest status update on Horizon Initiative. We're tracking to plan with 11% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "5e2bfd0a-3782-41ff-a76b-b0ccae720903",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2025-11-10T11:00:00.728003",
+    "text": "The JIRA system will undergo maintenance on February 25, 2026 from 11 PM to 3 AM. Plan accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "982d13d9-93da-46b0-8db7-c86bb5e59f03",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2026-01-27T10:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 26, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "14203265-08e8-409b-a18c-23ae87340832",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-01-15T02:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 16, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "f7788b41-5ce4-416e-8e6c-33d7e970a5d1",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2026-02-14T11:00:00.728003",
+    "text": "Really impressed with the progress on Project Atlas. Q4 numbers are looking strong \u2014 revenue is up 10% YoY.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "bfae4879-0958-4121-9f4d-45a4163ac2bb",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-12-14T09:00:00.728003",
+    "text": "Seriously concerned about the Marketing team's attrition rate this quarter. We've lost 34% of senior talent.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "6b980f54-babf-4c54-8d35-c4cb4a6134dd",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-02-09T03:00:00.728003",
+    "text": "Sharing the latest status update on Phoenix Relaunch. We're tracking to plan with 22% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "7ed0d337-ef17-45c5-892a-28f8f7ca5085",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2026-01-01T06:00:00.728003",
+    "text": "Sharing the latest status update on Horizon Initiative. We're tracking to plan with 7% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "00bce9eb-fb90-4f6c-9f4d-12b9b1ceca92",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-12-20T10:00:00.728003",
+    "text": "Really impressed with the progress on Project Lighthouse. Q1 numbers are looking strong \u2014 revenue is up 34% YoY.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "ca4e4592-b330-4600-98f8-356351028b97",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-11-27T02:00:00.728003",
+    "text": "ACTION REQUIRED: Vertex Dynamics contract expires in 48 hours. Legal and Sales need to sign off TODAY.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "408e2585-9d85-492c-a940-184113437e95",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-11-25T04:00:00.728003",
+    "text": "Excited to share that Aisha Patel closed the TechVision Inc deal worth $43M! Huge win for the HR team.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "f99951b4-df56-46be-8d5d-e2b9d0356928",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-03-11T05:00:00.728003",
+    "text": "Excited to share that Fatima Al-Hassan closed the TechVision Inc deal worth $50M! Huge win for the Finance team.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "211d999a-4c30-4e3d-af33-f9b9476edb73",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-10-22T02:00:00.728003",
+    "text": "Very disappointed with Q3 sales performance \u2014 24% below target. Root cause analysis needed this week.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "d1c4c949-c040-4926-b979-045c1ab9a345",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-12-27T08:00:00.728003",
+    "text": "Excited to share that James O'Brien closed the MetaCom Enterprise deal worth $9M! Huge win for the Leadership team.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "0d7d2abd-5c0f-4512-961d-2e6ebb97ff3c",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-12-17T08:00:00.728003",
+    "text": "Board meeting feedback was overwhelmingly positive. Leadership is very confident in our Phoenix Relaunch roadmap.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "50230aac-fa2d-45bb-9aeb-eb69d0dca31e",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-11-12T10:00:00.728003",
+    "text": "The Confluent Kafka system will undergo maintenance on March 12, 2026 from 11 PM to 3 AM. Plan accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "76d445c6-57b6-4a77-8a94-16d304405095",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-11-12T01:00:00.728003",
+    "text": "Budget overrun on DataBridge Migration has reached 41% above forecast. Finance needs a full reconciliation by tomorrow.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "e4076ffb-7df3-448f-861f-a459c3cd5b5b",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2025-12-08T03:00:00.728003",
+    "text": "Reminder: the weekly Sales sync has been moved to Thursday at 2 PM. Please update your calendars accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "c0080050-8e33-4491-b7f3-be4261fa2aeb",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-10-23T06:00:00.728003",
+    "text": "CRITICAL: Data breach suspected in Sales systems. Security team activated. Nina Petrov incident commander.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "1ac36d25-ca89-4b63-a4c6-543516ceca83",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-12-22T06:00:00.728003",
+    "text": "The Q4 budget review meeting is scheduled for next Monday at 10 AM EST. All department heads please attend.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "090f284d-a28f-4aca-b384-2f37b5746e2c",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2026-02-16T10:00:00.728003",
+    "text": "Attached is the updated project brief for Project Titan. Please review before Friday's standup meeting.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ca600c05-546a-4945-be26-aae0fe89e9e9",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2025-12-18T01:00:00.728003",
+    "text": "This is getting critical. The CloudShift delays are directly impacting our Q3 revenue commitments.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "c515275a-b33f-40a8-814f-cfc50dfcbe00",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-09-28T05:00:00.728003",
+    "text": "Sharing the latest status update on Project Lighthouse. We're tracking to plan with 24% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "3ba3ca65-25fa-40a5-8901-92f03a45a000",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2025-10-07T07:00:00.728003",
+    "text": "Sharing the latest status update on Nexus Platform. We're tracking to plan with 42% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "da144039-f74d-48db-8db2-3bef1e22cbbb",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2025-10-04T02:00:00.728003",
+    "text": "This is getting critical. The Fusion Analytics delays are directly impacting our Q1 revenue commitments.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "ab3d04f2-7a87-4ca4-9751-66ed3728444c",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2026-03-03T08:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 16, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "aa76a8bb-d74b-4b00-863e-55c499b07937",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-12-02T08:00:00.728003",
+    "text": "The Slack system will undergo maintenance on March 06, 2026 from 11 PM to 3 AM. Plan accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ba05c8fe-5f88-4314-8cfd-a4619127282d",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-11-07T01:00:00.728003",
+    "text": "We missed the Project Orion deadline by 3 weeks and the client is furious. We need to own this and fix it fast.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "8127aa5c-8bd9-4cb4-ad5a-932deda7cbdc",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2025-12-24T01:00:00.728003",
+    "text": "Congratulations to the Marketing team for exceeding their Q4 targets by 20%. Keep up the brilliant work!",
+    "sentiment_hint": "positive"
+  }
+]

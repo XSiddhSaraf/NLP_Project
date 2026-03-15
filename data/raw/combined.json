@@ -1,0 +1,1906 @@
+[
+  {
+    "id": "0cc1b39d-06de-46cf-b992-b7430bbb034a",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2026-01-15T01:00:00.728003",
+    "text": "Thanks everyone for the heroic effort on the deadline. This team consistently goes above and beyond.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "22a66159-f10a-41f1-bb6a-f08a11f479a5",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2026-01-12T01:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d2b44587-3bcc-4a26-9512-ee122596692d",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2025-11-03T08:00:00.728003",
+    "text": "The Nexus Platform launch went exceptionally well! The team delivered outstanding results and Yuki Tanaka did a phenomenal job leading the initiative.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "270cbb99-5b5a-4fc1-a874-ea5d03a51038",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2025-12-16T10:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "167f07d2-8a11-4fa6-9fc2-1c03dfe2086c",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2025-12-21T08:00:00.728003",
+    "text": "ESCALATION: Marcus Thompson flagged a compliance risk in the Project Atlas workflow. Stop all releases until reviewed.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "e5ec484a-d799-4e61-bf16-f0b754040ecd",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-10-05T08:00:00.728003",
+    "text": "Very disappointed with Q1 sales performance \u2014 36% below target. Root cause analysis needed this week.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "d80be472-ce8c-4800-9ebf-b7322d573c80",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2026-02-10T06:00:00.728003",
+    "text": "Congratulations to the Operations team for exceeding their Q3 targets by 45%. Keep up the brilliant work!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "3b770089-f475-4661-b569-21843df9fc52",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-10-01T02:00:00.728003",
+    "text": "New documentation for the Phoenix Relaunch API has been published to the internal wiki. Check it out.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "3f07cacb-4555-4f73-be16-f35f609580a5",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2026-02-23T10:00:00.728003",
+    "text": "Sharing the latest status update on Phoenix Relaunch. We're tracking to plan with 45% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "c52c0a40-6661-4d9c-8a82-b9b49ef62be4",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2026-01-07T07:00:00.728003",
+    "text": "Thanks everyone for the heroic effort on the deadline. This team consistently goes above and beyond.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "6224e09a-d568-4b0e-a2a6-6975d849d66f",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2026-02-21T07:00:00.728003",
+    "text": "The Q4 budget review meeting is scheduled for next Monday at 10 AM EST. All department heads please attend.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d911761a-c344-4262-a3e7-c18818181cad",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2026-03-03T11:00:00.728003",
+    "text": "Great collaboration between HR and Sales this sprint. Morale is high and productivity has significantly improved.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "fe7e3e99-3aa5-4edf-8e35-5bf7ea4b7f2c",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-10-11T07:00:00.728003",
+    "text": "New documentation for the Project Atlas API has been published to the internal wiki. Check it out.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "352f2e09-5b81-4378-b2af-b69c730671ea",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-12-02T10:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d47b9ed4-16a5-4ece-bb62-9a55ded8b5fa",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2026-01-29T11:00:00.728003",
+    "text": "The Fusion Analytics pilot results are in \u2014 42% efficiency gain confirmed. Ready to scale to all regions.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "d533f6fb-1dc6-40d8-8f20-29ea790fcac4",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-12-09T11:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 14, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d4d50b12-3a07-462e-bf23-871eb0ba7f37",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-11-26T05:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 21, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "09c577c4-d41b-4deb-8ad7-0b93707d2b70",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2026-02-14T04:00:00.728003",
+    "text": "The CloudShift pilot results are in \u2014 27% efficiency gain confirmed. Ready to scale to all regions.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "17de0e7e-2854-4097-bebc-6ddefd3519d6",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-09-26T03:00:00.728003",
+    "text": "The Nexus Platform pilot results are in \u2014 40% efficiency gain confirmed. Ready to scale to all regions.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "43c4584f-8934-428e-8cf1-7a384489c68d",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-10-15T06:00:00.728003",
+    "text": "FYI \u2014 Tom Bradley will be OOO from February 28, 2026 to February 08, 2026. Aisha Patel will be the point of contact during this period.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "8c4ff245-ae1b-4a9e-8c62-f90f39ad451d",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-11-16T08:00:00.728003",
+    "text": "Congratulations to the Engineering team for exceeding their Q2 targets by 37%. Keep up the brilliant work!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "caf80581-8f5b-44dc-ac29-69ce9976f98a",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-10-21T08:00:00.728003",
+    "text": "We missed the Project Orion deadline by 3 weeks and the client is furious. We need to own this and fix it fast.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "f4e4b918-3b4a-4584-8843-8b35b2f7d0a5",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-01-28T08:00:00.728003",
+    "text": "Thanks everyone for the heroic effort on the deadline. This team consistently goes above and beyond.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "9f2888b7-f93d-4137-9e46-a8f7125a3798",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-12-14T02:00:00.728003",
+    "text": "Excited to share that Robert Walsh closed the TechVision Inc deal worth $44M! Huge win for the Finance team.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "ee239ee2-569e-495d-b219-a2c10f0304fd",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-10-19T04:00:00.728003",
+    "text": "Reminder: the weekly Engineering sync has been moved to Thursday at 2 PM. Please update your calendars accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "3bc4009b-b57f-45b6-bb39-2240e1ae08b7",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2025-10-12T10:00:00.728003",
+    "text": "This is getting critical. The Project Orion delays are directly impacting our Q2 revenue commitments.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "bd2ee9b9-060d-4283-89a2-c0694ccba434",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2025-11-26T01:00:00.728003",
+    "text": "Thanks everyone for the heroic effort on the deadline. This team consistently goes above and beyond.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "265d540e-e4a1-4a47-8fd3-e03aa4aa2c10",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2026-02-07T07:00:00.728003",
+    "text": "Heads up: the Leadership team headcount plan for H2 is under final review by Leadership.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "0b914277-2e6b-44ad-b59b-437524394cbe",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-12-11T05:00:00.728003",
+    "text": "HIGH PRIORITY: Board presentation in 2 hours and the JIRA demo environment is broken. Fix urgent.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "a3ac6f06-805a-47a6-af2b-0bee040dc26e",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-01-15T06:00:00.728003",
+    "text": "URGENT: Production database is down. All hands on deck \u2014 Yuki Tanaka please jump on immediately.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "552c7f6e-b6da-4704-b3f2-e3ca6535c564",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2026-02-28T08:00:00.728003",
+    "text": "We missed the DataBridge Migration deadline by 3 weeks and the client is furious. We need to own this and fix it fast.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "8328b9ad-edb6-4152-803c-565603c3850d",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2026-02-27T11:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ffcb827d-9ed3-4ae6-8231-ae95e295e92b",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-12-27T02:00:00.728003",
+    "text": "Security audit revealed critical vulnerabilities in the Salesforce infrastructure. This is a P0 issue.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "4a05d9bb-31cc-458d-b1dc-4e8a9a4e3035",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-09-27T04:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 28, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "aecc1613-8936-4346-a80c-398d765db15c",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-10-22T02:00:00.728003",
+    "text": "Thanks everyone for the heroic effort on the deadline. This team consistently goes above and beyond.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "30a5b173-2587-470b-9a6c-8b0c58e010cb",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-11-19T02:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d4994335-ed86-47cd-9627-3e4e0dfca39d",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2025-10-09T06:00:00.728003",
+    "text": "Great collaboration between Sales and Marketing this sprint. Morale is high and productivity has significantly improved.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "39dd8a7b-5579-4bd0-9f47-9722c4afa96f",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2026-01-02T05:00:00.728003",
+    "text": "Heads up: the Operations team headcount plan for H1 is under final review by Leadership.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "37274a9f-b2fe-4d64-9e23-949662d211e6",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2026-03-13T04:00:00.728003",
+    "text": "Attached is the updated project brief for DataBridge Migration. Please review before Friday's standup meeting.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "b85a5f6d-7938-4205-86ec-c81d8ec15815",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-11-30T02:00:00.728003",
+    "text": "FYI \u2014 David Kim will be OOO from February 19, 2026 to February 19, 2026. Elena Rodriguez will be the point of contact during this period.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d65feb28-ca51-4aef-ab19-4997e419dd09",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-11-19T11:00:00.728003",
+    "text": "Budget overrun on Project Titan has reached 33% above forecast. Finance needs a full reconciliation by tomorrow.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "2387438a-f9a0-413d-b179-79d06fef79e7",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2026-01-18T02:00:00.728003",
+    "text": "FYI \u2014 Sarah Chen will be OOO from March 04, 2026 to February 24, 2026. Carlos Mendez will be the point of contact during this period.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "f960ec19-f459-4a20-854c-e82b82818a5c",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2025-11-18T09:00:00.728003",
+    "text": "Really impressed with the progress on Horizon Initiative. Q2 numbers are looking strong \u2014 revenue is up 35% YoY.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "8e38b0c4-1e1c-4344-99ab-0ec3e9e7af59",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-02-01T03:00:00.728003",
+    "text": "Great collaboration between Sales and Operations this sprint. Morale is high and productivity has significantly improved.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "dabb6629-8c23-45c1-919c-cd1ee1f678b6",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-12-04T02:00:00.728003",
+    "text": "The Q4 budget review meeting is scheduled for next Monday at 10 AM EST. All department heads please attend.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ff2aad0b-d9a9-4ece-91a9-a2de5f4d3f02",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-11-05T07:00:00.728003",
+    "text": "Great collaboration between Sales and Finance this sprint. Morale is high and productivity has significantly improved.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "36a618ea-3bf4-4954-84cb-81d22ceb962f",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2026-02-03T06:00:00.728003",
+    "text": "HIGH PRIORITY: Board presentation in 2 hours and the Snowflake demo environment is broken. Fix urgent.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "b878b11b-c599-4b48-8175-c64585f78a74",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-10-22T04:00:00.728003",
+    "text": "Reminder: the weekly Leadership sync has been moved to Thursday at 2 PM. Please update your calendars accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "45b45492-d689-4757-884d-4893eb4d544d",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-11-19T11:00:00.728003",
+    "text": "This is getting critical. The Project Lighthouse delays are directly impacting our Q3 revenue commitments.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "9e03a137-573d-4697-85cc-47705b47728a",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2026-01-04T04:00:00.728003",
+    "text": "FYI \u2014 Nina Petrov will be OOO from February 22, 2026 to February 14, 2026. Elena Rodriguez will be the point of contact during this period.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d347173b-ed0f-4818-a150-675af4cb4f35",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-11-26T02:00:00.728003",
+    "text": "Please complete the mandatory compliance training by end of month. Contact HR if you have any questions.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "7abdde29-0ae9-4d51-80c3-3d65802243af",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-10-17T07:00:00.728003",
+    "text": "Sharing the latest status update on Horizon Initiative. We're tracking to plan with 11% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "5e2bfd0a-3782-41ff-a76b-b0ccae720903",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2025-11-10T11:00:00.728003",
+    "text": "The JIRA system will undergo maintenance on February 25, 2026 from 11 PM to 3 AM. Plan accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "982d13d9-93da-46b0-8db7-c86bb5e59f03",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2026-01-27T10:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 26, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "14203265-08e8-409b-a18c-23ae87340832",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-01-15T02:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 16, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "f7788b41-5ce4-416e-8e6c-33d7e970a5d1",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2026-02-14T11:00:00.728003",
+    "text": "Really impressed with the progress on Project Atlas. Q4 numbers are looking strong \u2014 revenue is up 10% YoY.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "bfae4879-0958-4121-9f4d-45a4163ac2bb",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-12-14T09:00:00.728003",
+    "text": "Seriously concerned about the Marketing team's attrition rate this quarter. We've lost 34% of senior talent.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "6b980f54-babf-4c54-8d35-c4cb4a6134dd",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-02-09T03:00:00.728003",
+    "text": "Sharing the latest status update on Phoenix Relaunch. We're tracking to plan with 22% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "7ed0d337-ef17-45c5-892a-28f8f7ca5085",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2026-01-01T06:00:00.728003",
+    "text": "Sharing the latest status update on Horizon Initiative. We're tracking to plan with 7% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "00bce9eb-fb90-4f6c-9f4d-12b9b1ceca92",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-12-20T10:00:00.728003",
+    "text": "Really impressed with the progress on Project Lighthouse. Q1 numbers are looking strong \u2014 revenue is up 34% YoY.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "ca4e4592-b330-4600-98f8-356351028b97",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-11-27T02:00:00.728003",
+    "text": "ACTION REQUIRED: Vertex Dynamics contract expires in 48 hours. Legal and Sales need to sign off TODAY.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "408e2585-9d85-492c-a940-184113437e95",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-11-25T04:00:00.728003",
+    "text": "Excited to share that Aisha Patel closed the TechVision Inc deal worth $43M! Huge win for the HR team.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "f99951b4-df56-46be-8d5d-e2b9d0356928",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2026-03-11T05:00:00.728003",
+    "text": "Excited to share that Fatima Al-Hassan closed the TechVision Inc deal worth $50M! Huge win for the Finance team.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "211d999a-4c30-4e3d-af33-f9b9476edb73",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-10-22T02:00:00.728003",
+    "text": "Very disappointed with Q3 sales performance \u2014 24% below target. Root cause analysis needed this week.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "d1c4c949-c040-4926-b979-045c1ab9a345",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-12-27T08:00:00.728003",
+    "text": "Excited to share that James O'Brien closed the MetaCom Enterprise deal worth $9M! Huge win for the Leadership team.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "0d7d2abd-5c0f-4512-961d-2e6ebb97ff3c",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-12-17T08:00:00.728003",
+    "text": "Board meeting feedback was overwhelmingly positive. Leadership is very confident in our Phoenix Relaunch roadmap.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "50230aac-fa2d-45bb-9aeb-eb69d0dca31e",
+    "source": "email",
+    "department": "Operations",
+    "timestamp": "2025-11-12T10:00:00.728003",
+    "text": "The Confluent Kafka system will undergo maintenance on March 12, 2026 from 11 PM to 3 AM. Plan accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "76d445c6-57b6-4a77-8a94-16d304405095",
+    "source": "email",
+    "department": "Finance",
+    "timestamp": "2025-11-12T01:00:00.728003",
+    "text": "Budget overrun on DataBridge Migration has reached 41% above forecast. Finance needs a full reconciliation by tomorrow.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "e4076ffb-7df3-448f-861f-a459c3cd5b5b",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2025-12-08T03:00:00.728003",
+    "text": "Reminder: the weekly Sales sync has been moved to Thursday at 2 PM. Please update your calendars accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "c0080050-8e33-4491-b7f3-be4261fa2aeb",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-10-23T06:00:00.728003",
+    "text": "CRITICAL: Data breach suspected in Sales systems. Security team activated. Nina Petrov incident commander.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "1ac36d25-ca89-4b63-a4c6-543516ceca83",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-12-22T06:00:00.728003",
+    "text": "The Q4 budget review meeting is scheduled for next Monday at 10 AM EST. All department heads please attend.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "090f284d-a28f-4aca-b384-2f37b5746e2c",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2026-02-16T10:00:00.728003",
+    "text": "Attached is the updated project brief for Project Titan. Please review before Friday's standup meeting.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ca600c05-546a-4945-be26-aae0fe89e9e9",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2025-12-18T01:00:00.728003",
+    "text": "This is getting critical. The CloudShift delays are directly impacting our Q3 revenue commitments.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "c515275a-b33f-40a8-814f-cfc50dfcbe00",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2025-09-28T05:00:00.728003",
+    "text": "Sharing the latest status update on Project Lighthouse. We're tracking to plan with 24% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "3ba3ca65-25fa-40a5-8901-92f03a45a000",
+    "source": "email",
+    "department": "HR",
+    "timestamp": "2025-10-07T07:00:00.728003",
+    "text": "Sharing the latest status update on Nexus Platform. We're tracking to plan with 42% of milestones completed.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "da144039-f74d-48db-8db2-3bef1e22cbbb",
+    "source": "email",
+    "department": "Marketing",
+    "timestamp": "2025-10-04T02:00:00.728003",
+    "text": "This is getting critical. The Fusion Analytics delays are directly impacting our Q1 revenue commitments.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "ab3d04f2-7a87-4ca4-9751-66ed3728444c",
+    "source": "email",
+    "department": "Leadership",
+    "timestamp": "2026-03-03T08:00:00.728003",
+    "text": "Monthly all-hands is confirmed for the February 16, 2026. Agenda will be shared 48 hours in advance.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "aa76a8bb-d74b-4b00-863e-55c499b07937",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-12-02T08:00:00.728003",
+    "text": "The Slack system will undergo maintenance on March 06, 2026 from 11 PM to 3 AM. Plan accordingly.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ba05c8fe-5f88-4314-8cfd-a4619127282d",
+    "source": "email",
+    "department": "Sales",
+    "timestamp": "2025-11-07T01:00:00.728003",
+    "text": "We missed the Project Orion deadline by 3 weeks and the client is furious. We need to own this and fix it fast.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "8127aa5c-8bd9-4cb4-ad5a-932deda7cbdc",
+    "source": "email",
+    "department": "Engineering",
+    "timestamp": "2025-12-24T01:00:00.728003",
+    "text": "Congratulations to the Marketing team for exceeding their Q4 targets by 20%. Keep up the brilliant work!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "03ea0906-c0ef-4b14-9704-f0f87b7b1669",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-12-15T08:00:00.729675",
+    "text": "Q4 pipeline is looking amazing. Tom Bradley is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "e8b1f76f-015e-4c49-a532-6c48930b821f",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-11-17T15:00:00.729675",
+    "text": "Huge thanks to Nina Petrov \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "3d52243a-c982-47dd-bdcb-35c3bbdd70ce",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-02T14:00:00.729675",
+    "text": "Q3 pipeline is looking amazing. Nina Petrov is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "97703275-d0d5-41e4-b8e4-72b9c9c0c482",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-02-26T10:00:00.729675",
+    "text": "Q3 pipeline is looking amazing. Elena Rodriguez is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "7ba62184-3416-4842-a079-b706cab91fbf",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-02-25T03:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "e0f5d1cb-99e7-43b9-a286-00a35a82c50f",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-01-30T04:00:00.729675",
+    "text": "Just saw the Project Atlas metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "4251676b-16b3-40db-9690-302644aa5605",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-11-04T03:00:00.729675",
+    "text": "Just saw the Nexus Platform metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "0da18e24-167f-42ce-b468-679811862f02",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-16T07:00:00.729675",
+    "text": "Not happy with how the client meeting went. We need to do better.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "07d32260-a7ae-4d45-bca7-0e51e29017f0",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-14T08:00:00.729675",
+    "text": "Hey Elena Rodriguez, can you share the latest Fusion Analytics deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "9b3b92e5-04e9-41f7-9b9f-9bfad3d7b443",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-01-25T02:00:00.729675",
+    "text": "Shoutout to Tom Bradley for helping debug the Tableau issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "982cc760-11f6-433e-a2f7-d0b3cdc1b712",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-01-07T10:00:00.729675",
+    "text": "Hey Nina Petrov, can you share the latest Project Orion deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "726fa24e-8717-46f8-8add-7103d1823836",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-23T13:00:00.729675",
+    "text": "Just saw the DataBridge Migration metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "e9bcc4bc-cf4b-4551-a31c-ce2fd0fb997b",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-12-14T11:00:00.729675",
+    "text": "Hey Robert Walsh, can you share the latest Phoenix Relaunch deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4824e9a9-bbe2-497a-8b20-94ee41162424",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2026-01-12T08:00:00.729675",
+    "text": "FYI the Phoenix Relaunch PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "2e8662dd-9574-47a7-b238-208fbc17266b",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-09-30T14:00:00.729675",
+    "text": "Not happy with how the client meeting went. We need to do better.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "f4351a93-b365-4fdc-92b1-b1c085d60d74",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-12-30T02:00:00.729675",
+    "text": "Huge thanks to Mei-Lin Zhang \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "f9f3fb3b-4c8c-4f99-9981-038b0c8e582e",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-09-29T09:00:00.729675",
+    "text": "Shoutout to Marcus Thompson for helping debug the AWS Lambda issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "557d7140-c0d9-44bf-b1f5-afce02f981ae",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-21T03:00:00.729675",
+    "text": "burnout is real... the workload this quarter has been unsustainable \ud83d\ude14",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "fb21b67a-e2d7-4322-a442-0aec79a542cd",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2026-01-31T05:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ecf16b95-29d6-4a3a-89ad-89de10db805d",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2026-03-01T09:00:00.729675",
+    "text": "Not happy with how the client meeting went. We need to do better.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "31fce744-a11d-4928-90eb-9cd484d52252",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-11-01T11:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "5d5efd12-ee85-46f7-8767-c23c02751b26",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-12-07T09:00:00.729675",
+    "text": "Shoutout to Marcus Thompson for helping debug the Tableau issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "139164ed-a699-4093-a7ac-1c58727c08ce",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-11-17T15:00:00.729675",
+    "text": "Shoutout to Marcus Thompson for helping debug the Slack issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "cdbb7cd4-84f1-414d-9a9d-e49da7565b4a",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-02-01T09:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "b1280862-caca-4031-80eb-cdd1e0459117",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-12-30T07:00:00.729675",
+    "text": "Just saw the Nexus Platform metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "1fc3e38d-3bb9-4f02-b257-a43653261543",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-03-05T01:00:00.729675",
+    "text": "FYI the CloudShift PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "63b8d6fb-c22b-4b8c-b538-116b8b43db50",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-12-14T04:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "2bf7db94-42f9-4814-b7cd-28455403fde8",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-03-07T11:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4603e494-f21d-43c7-808b-82d05caab14e",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2026-01-09T06:00:00.729675",
+    "text": "The Sales team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "678d77ab-6c72-4fbf-bced-3185b774b37e",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-25T06:00:00.729675",
+    "text": "FYI the Fusion Analytics PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "e6e3efc1-9bcf-4a03-978d-1640fbaa5fcc",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-01-19T04:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "38a29d99-8e14-4595-8e4b-bc1e1e0d0b35",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-11-20T07:00:00.729675",
+    "text": "The Sales team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "dd882994-c55f-44b2-b8f1-daac4674b74f",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-12-10T12:00:00.729675",
+    "text": "Really frustrated with the Fusion Analytics delays. We need to talk.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "0026f00d-1518-48f0-adc2-dce4d38380f0",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2026-03-05T14:00:00.729675",
+    "text": "Huge thanks to James O'Brien \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "4d1bff1d-2b6b-4038-b458-cb80846ebbda",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-10-14T01:00:00.729675",
+    "text": "Just saw the Nexus Platform metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "f91e1600-36f3-47f4-9a8f-cb3744924785",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-01-18T13:00:00.729675",
+    "text": "Q1 pipeline is looking amazing. Tom Bradley is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "8f9214c7-d7e5-4dad-87b6-151be86dfc1e",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2026-03-03T04:00:00.729675",
+    "text": "Anyone else having issues with JIRA? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "b6f83a46-58d5-4b63-9529-9049cb91f020",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-02-11T06:00:00.729675",
+    "text": "Anyone else having issues with Tableau? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "56f9ff14-117b-4890-b1f6-b92effb0568e",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2026-02-17T07:00:00.729675",
+    "text": "FYI the Phoenix Relaunch PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "8927d293-6af1-446a-a679-bce2b0a7c0a0",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-11-17T11:00:00.729675",
+    "text": "The Finance team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "fa25cae1-4b3a-40d3-b7c7-c3ad507af1fd",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-09-18T05:00:00.729675",
+    "text": "Shoutout to Elena Rodriguez for helping debug the Slack issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "7caa4b09-f735-43f7-a78f-0967056112b5",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-12-23T11:00:00.729675",
+    "text": "Q3 pipeline is looking amazing. Mei-Lin Zhang is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "b2095478-8f53-4d43-be19-e228b389c7ac",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-11-07T04:00:00.729675",
+    "text": "Reminder: Leadership all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "7afbf566-381c-4b33-9178-65b10aa0ca7c",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-01-25T05:00:00.729675",
+    "text": "Anyone else having issues with ServiceNow? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4acdcb81-fd41-4a54-bd26-831a3141f1b3",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-02-20T14:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4c3da7bc-4472-447a-804a-3b193fbd1a14",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-01-05T14:00:00.729675",
+    "text": "Q4 pipeline is looking amazing. James O'Brien is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "e6a082b8-584c-437d-a177-0e9ba1c1edde",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2025-12-11T05:00:00.729675",
+    "text": "Reminder: Engineering all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "982522c9-1a8f-49fd-86d6-0fc684967c36",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-12-12T07:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "645dcf04-c61c-4e1d-be96-199856a530f0",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-11-16T11:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "bc8db409-31b0-4be8-a9d2-a1db4099f0fb",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-01-29T14:00:00.729675",
+    "text": "Just saw the Nexus Platform metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "3a329dbf-3b5f-4479-9aaf-1c19f7ac578a",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-11-14T13:00:00.729675",
+    "text": "Just saw the DataBridge Migration metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "b4a9b36b-137d-4117-b5ac-09fafcedcb4d",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-12-31T15:00:00.729675",
+    "text": "The Sales team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "ee7d218b-097b-44ad-b112-5916eced87f8",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-04T03:00:00.729675",
+    "text": "FYI the Nexus Platform PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "1d0437e5-91c2-4e26-8e61-af2275776f6c",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-09-20T08:00:00.729675",
+    "text": "Just saw the Project Titan metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "daf77c6c-65d5-4a3e-981c-31441268a401",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-11-19T07:00:00.729675",
+    "text": "Huge thanks to Fatima Al-Hassan \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "6a68189f-d112-436f-a58d-ce322c60d2fe",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2026-03-06T04:00:00.729675",
+    "text": "FYI the Nexus Platform PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d8c27952-402e-42c1-a07e-ddd921e5ff9f",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-02-24T01:00:00.729675",
+    "text": "Really frustrated with the CloudShift delays. We need to talk.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "82807b15-4af8-49a4-92e9-7983a2473c6f",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-15T06:00:00.729675",
+    "text": "Shoutout to Fatima Al-Hassan for helping debug the ServiceNow issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "bc924519-02a2-4cee-8d9c-21aefc52ea0e",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-10-03T11:00:00.729675",
+    "text": "Anyone else having issues with Confluent Kafka? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4e5c04aa-5cd1-465e-bbf4-84a54f5f2706",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-02-28T14:00:00.729675",
+    "text": "Not happy with how the client meeting went. We need to do better.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "adcf2f49-4668-4450-b327-f2de1430e486",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-05T14:00:00.729675",
+    "text": "FYI the Fusion Analytics PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "b2badf69-a62a-4920-9886-85c102bab8e1",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-11-02T09:00:00.729675",
+    "text": "Shoutout to Marcus Thompson for helping debug the AWS Lambda issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "92a4f9a2-3c0e-4137-a2f0-444c62267fff",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-09-25T05:00:00.729675",
+    "text": "Anyone else having issues with ServiceNow? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "9c132142-3319-477c-b9bc-8ad51cdc2f41",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-28T10:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "f4e4855c-bd60-4896-ac71-45e76c4e6ca8",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-01-29T01:00:00.729675",
+    "text": "The JIRA is broken again... third time this week \ud83d\ude24",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "7d96d61d-f135-41c2-8055-8787301e5cae",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-12-28T09:00:00.729675",
+    "text": "Q4 pipeline is looking amazing. David Kim is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "9479e1f3-3870-46bc-96d5-fbd35e11e1c5",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-03-03T01:00:00.729675",
+    "text": "Reminder: Sales all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ccaa9da6-8ce8-4c78-8e55-0474c25b3964",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-15T05:00:00.729675",
+    "text": "Reminder: Operations all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "351910c9-0ebc-47a0-9fe1-10308526555f",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-09-19T02:00:00.729675",
+    "text": "Hey James O'Brien, can you share the latest DataBridge Migration deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "774f5043-a368-490f-8557-1c57830c3a05",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-04T06:00:00.729675",
+    "text": "Anyone else having issues with Slack? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "8f6b0fc4-6a98-4114-8b24-e5f5990ab6a1",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-02-10T03:00:00.729675",
+    "text": "Reminder: HR all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d2360f90-7fc9-4942-8fe8-4654bab5c154",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-24T12:00:00.729675",
+    "text": "Anyone else having issues with Confluent Kafka? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "c0f44ab8-596e-4713-b7f9-ab1c85975959",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2026-01-17T03:00:00.729675",
+    "text": "The Leadership team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "627eed1b-c47c-47ca-8f60-f82ba57adad1",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-01-07T14:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "1952fd36-272d-4523-96e2-58f54085391d",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-01-07T07:00:00.729675",
+    "text": "Anyone else having issues with Slack? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "0635b5ba-7042-4597-bf22-c0d11c0ee4dd",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-11-07T15:00:00.729675",
+    "text": "This process is way too slow. We're losing deals because of HR bottlenecks.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "2623fc0f-5afb-4900-8395-8492d7e0650c",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-03-04T14:00:00.729675",
+    "text": "Anyone else having issues with JIRA? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "af0ded1a-d7d8-4a19-95f7-c5416f094766",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-02-14T11:00:00.729675",
+    "text": "Shoutout to Fatima Al-Hassan for helping debug the Snowflake issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "3908508e-e2ba-43dd-9c97-923dbdf7d523",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-10-28T11:00:00.729675",
+    "text": "FYI the Project Titan PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "34f754ab-977b-449f-a414-fc581ac35613",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-31T09:00:00.729675",
+    "text": "Q1 pipeline is looking amazing. Fatima Al-Hassan is on fire this quarter!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "447ace1a-f6b9-4042-bb41-4829c48f3934",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-11-15T12:00:00.729675",
+    "text": "Shoutout to Sarah Chen for helping debug the JIRA issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "99f9e1af-326d-477d-a075-06897971020e",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-02-04T06:00:00.729675",
+    "text": "Shoutout to Marcus Thompson for helping debug the AWS Lambda issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "a4690f6f-aefb-421f-831e-ace9b189ec73",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-01T14:00:00.729675",
+    "text": "Hey David Kim, can you share the latest DataBridge Migration deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ec0b17d2-13ee-4101-9cd5-b500ae78bc3c",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-12-31T02:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "a59ea847-9a29-422c-a828-48ad9d88d3ed",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-10-12T14:00:00.729675",
+    "text": "Reminder: HR all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "6fa723db-4636-48d4-8031-d0924cdf6801",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-11-05T05:00:00.729675",
+    "text": "burnout is real... the workload this quarter has been unsustainable \ud83d\ude14",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "4aa6b4b0-e6f0-409c-956e-2bc5eb76d45d",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-01-08T01:00:00.729675",
+    "text": "The HR team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "bb85b775-2aeb-4a48-a63f-5aa968cdb07c",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-03-11T11:00:00.729675",
+    "text": "Huge thanks to Marcus Thompson \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "eb6a5346-5314-468e-98dc-22bc3cef53a7",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-02-11T03:00:00.729675",
+    "text": "FYI the Project Titan PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "5f5cda25-c0ad-4d0b-a1af-13c2ae3b0ff7",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-03-13T04:00:00.729675",
+    "text": "FYI the Horizon Initiative PR is ready for review.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "c46db313-c1e7-45f1-8a7a-aaf966ed14dc",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-22T15:00:00.729675",
+    "text": "Just saw the Project Lighthouse metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "8b33b211-9885-46ef-93eb-629efc74f5bc",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-12-20T15:00:00.729675",
+    "text": "Hey Nina Petrov, can you share the latest Phoenix Relaunch deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ee04a881-567d-4733-9cd3-06665a098d54",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-12-24T14:00:00.729675",
+    "text": "Hey Alex Johnson, can you share the latest Project Atlas deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ee80b3bb-77bc-45e5-a84e-0e26833c3e9f",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-11-13T03:00:00.729675",
+    "text": "Not happy with how the client meeting went. We need to do better.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "ccdf697c-a763-4276-af52-ccb8e031172f",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2026-02-20T02:00:00.729675",
+    "text": "Hey Robert Walsh, can you share the latest Project Lighthouse deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "a5197dfb-ee98-4925-af93-aa12f40d425a",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2026-01-16T10:00:00.729675",
+    "text": "Just saw the Fusion Analytics metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "d12dea5d-a0a8-41e1-a4b5-eb0030e80d18",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-31T05:00:00.729675",
+    "text": "Just saw the Project Orion metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "0c9e3ca8-42c6-4a80-ac11-1c50abb661b7",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-10-16T01:00:00.729675",
+    "text": "Reminder: Finance all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "ba4b9c6a-ddd1-4395-8134-77916f759baa",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-01-05T10:00:00.729675",
+    "text": "Huge thanks to Elena Rodriguez \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "be4bb272-808d-41fe-b349-9c6d3bf370f8",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-11-12T12:00:00.729675",
+    "text": "This process is way too slow. We're losing deals because of Operations bottlenecks.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "9dba8006-bea2-4421-a1cc-14ae3965a652",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-01-04T12:00:00.729675",
+    "text": "Shoutout to Sarah Chen for helping debug the AWS Lambda issue so quickly!",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "e012488b-abe5-4cb4-a8c6-cd269280cb9f",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2026-02-21T11:00:00.729675",
+    "text": "This process is way too slow. We're losing deals because of Engineering bottlenecks.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "d2e13b75-cca6-4c18-9713-c80aa6636302",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2026-01-06T07:00:00.729675",
+    "text": "Huge thanks to Marcus Thompson \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "bd66d3f7-dfd9-41ba-8abc-9f5fe65877dd",
+    "source": "slack",
+    "department": "Finance",
+    "timestamp": "2025-09-27T07:00:00.729675",
+    "text": "The JIRA is broken again... third time this week \ud83d\ude24",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "e3eebbc1-fb7f-45f5-b9af-dbc09188622a",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-12-12T01:00:00.729675",
+    "text": "Anyone else having issues with JIRA? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "22aa9a4b-e54c-4769-a3eb-7b6b2268074a",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-10-11T08:00:00.729675",
+    "text": "Just saw the CloudShift metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "04a58f9a-06c1-4ad1-b53a-f2baaa8edcf3",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2025-10-03T02:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "d91f20cb-6d13-449f-bb35-d3a361880f78",
+    "source": "slack",
+    "department": "Marketing",
+    "timestamp": "2025-10-19T04:00:00.729675",
+    "text": "Huge thanks to Alex Johnson \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "a5b0e52b-81cc-49dc-87da-41d4fbdd5753",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-02-24T11:00:00.729675",
+    "text": "The Sales team is such a great group to collaborate with. Super responsive.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "38719f8b-9d83-4edc-bb10-b91732d0a2a4",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-09-24T08:00:00.729675",
+    "text": "Just saw the Nexus Platform metrics \u2014 absolutely crushing it \ud83d\ude80",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "eda91832-2411-41c3-9800-f8a5605661dd",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-11-11T15:00:00.729675",
+    "text": "Hey Alex Johnson, can you share the latest Nexus Platform deck?",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "a586dac8-8ebf-411b-a1cc-c5c8f0447cd8",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-02-18T03:00:00.729675",
+    "text": "Reminder: Leadership all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4ac2e85d-266e-44b5-af74-99f6c8708e43",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-09-27T08:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "646dd8d4-5a0b-44c7-8d52-a38de0318071",
+    "source": "slack",
+    "department": "Leadership",
+    "timestamp": "2026-03-07T05:00:00.729675",
+    "text": "Working from home today, ping me on Slack for anything urgent.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "da70f7fb-6f4d-4ea4-bdae-4cc97981afec",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2026-03-11T02:00:00.729675",
+    "text": "Huge thanks to Alex Johnson \u2014 the client call went really well \ud83c\udf89",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "a4d4289c-8f19-4d0e-96c8-95c4a7130fc4",
+    "source": "slack",
+    "department": "Operations",
+    "timestamp": "2025-11-13T06:00:00.729675",
+    "text": "Anyone else having issues with Slack? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "4068b51a-88fc-4c09-b606-038c52e393f6",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-10-07T07:00:00.729675",
+    "text": "Anyone else having issues with ServiceNow? Seems slow.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "756dd5b9-4baa-438b-a1b0-8e8d3548e9a9",
+    "source": "slack",
+    "department": "Engineering",
+    "timestamp": "2025-09-22T14:00:00.729675",
+    "text": "This process is way too slow. We're losing deals because of HR bottlenecks.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "8c4fd78e-8e07-490f-b414-947382914d68",
+    "source": "slack",
+    "department": "HR",
+    "timestamp": "2026-01-11T03:00:00.729675",
+    "text": "burnout is real... the workload this quarter has been unsustainable \ud83d\ude14",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "ac74d3ff-43e0-4195-820b-cd7774a8a9d6",
+    "source": "slack",
+    "department": "Sales",
+    "timestamp": "2025-12-21T08:00:00.729675",
+    "text": "Reminder: Sales all-hands is at 3 PM today.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "eef6a384-8e01-4d46-b8aa-a720a17ba71c",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2026-01-16T17:00:00.731921",
+    "text": "Meeting: Fusion Analytics Strategy Review | February 20, 2026\nAttendees: Elena Rodriguez, Marcus Thompson, Engineering leadership\nKey Points:\n- Fusion Analytics is at risk relative to roadmap milestones\n- Leadership raised concerns about resource allocation for Q3\n- Elena Rodriguez presented updated market analysis showing 39% growth opportunity\n- Decision: Increase investment in Fusion Analytics by $31K for next quarter\nAction Items:\n- Elena Rodriguez: Share revised timeline by February 07, 2026\n- Engineering leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 07, 2026",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "e2fb46ec-2908-4d58-b131-7a592ee0fe22",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2026-01-19T17:00:00.731921",
+    "text": "Meeting: Fusion Analytics Strategy Review | March 15, 2026\nAttendees: Marcus Thompson, Elena Rodriguez, Engineering leadership\nKey Points:\n- Fusion Analytics is at risk relative to roadmap milestones\n- Leadership raised concerns about resource allocation for Q3\n- Marcus Thompson presented updated market analysis showing 8% growth opportunity\n- Decision: Increase investment in Fusion Analytics by $38K for next quarter\nAction Items:\n- Marcus Thompson: Share revised timeline by March 06, 2026\n- Engineering leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 06, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "a1f5ac9b-fde1-453e-8916-68d475d55a64",
+    "source": "meeting_notes",
+    "department": "Operations",
+    "timestamp": "2026-01-02T17:00:00.731921",
+    "text": "Meeting: DataBridge Migration Strategy Review | March 02, 2026\nAttendees: Aisha Patel, Priya Sharma, Marketing leadership\nKey Points:\n- DataBridge Migration is at risk relative to roadmap milestones\n- Operations raised concerns about resource allocation for Q3\n- Aisha Patel presented updated market analysis showing 27% growth opportunity\n- Decision: Increase investment in DataBridge Migration by $36K for next quarter\nAction Items:\n- Aisha Patel: Share revised timeline by February 11, 2026\n- Marketing leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 11, 2026",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "511c6852-c906-448f-992e-231bbf0e1911",
+    "source": "meeting_notes",
+    "department": "Operations",
+    "timestamp": "2025-12-22T17:00:00.731921",
+    "text": "Meeting: Project Lighthouse Strategy Review | February 25, 2026\nAttendees: Carlos Mendez, Marcus Thompson, Sales leadership\nKey Points:\n- Project Lighthouse is slightly behind relative to roadmap milestones\n- Sales raised concerns about resource allocation for Q1\n- Carlos Mendez presented updated market analysis showing 5% growth opportunity\n- Decision: Increase investment in Project Lighthouse by $27K for next quarter\nAction Items:\n- Carlos Mendez: Share revised timeline by February 12, 2026\n- Sales leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 12, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "f940f31a-8078-49ab-b491-5a75104c7e59",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2026-03-11T17:00:00.731921",
+    "text": "Meeting: Q4 Business Review | February 22, 2026\nAttendees: C-Suite, HR Heads\nRevenue Performance:\n- Total revenue: $41M vs $41M target (ahead of schedule)\n- HR: 5% of quota achieved\n- Finance: strong performance, 14% above plan\nKey Risks:\n- Project Atlas launch delay may impact H1 targets\n- Competitive pressure from Pinnacle Solutions increasing in enterprise segment\n- Talent gap in HR needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Atlas delivery\n2. Strengthen Pinnacle Solutions partnership\n3. Upskill HR team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "6ca530a5-2aec-4a46-b4b1-46ab669afd42",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2026-03-12T17:00:00.731921",
+    "text": "Meeting: Horizon Initiative Strategy Review | March 10, 2026\nAttendees: Fatima Al-Hassan, Elena Rodriguez, Leadership leadership\nKey Points:\n- Horizon Initiative is on track relative to roadmap milestones\n- Engineering raised concerns about resource allocation for Q4\n- Fatima Al-Hassan presented updated market analysis showing 45% growth opportunity\n- Decision: Increase investment in Horizon Initiative by $24K for next quarter\nAction Items:\n- Fatima Al-Hassan: Share revised timeline by February 18, 2026\n- Leadership leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 18, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "7659e863-41eb-4834-8204-32dfc1dda167",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2026-03-13T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | March 05, 2026\nAttendees: C-Suite, HR Heads\nRevenue Performance:\n- Total revenue: $12M vs $49M target (ahead of schedule)\n- HR: 37% of quota achieved\n- Marketing: strong performance, 17% above plan\nKey Risks:\n- Phoenix Relaunch launch delay may impact H1 targets\n- Competitive pressure from Pinnacle Solutions increasing in enterprise segment\n- Talent gap in HR needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Phoenix Relaunch delivery\n2. Strengthen Pinnacle Solutions partnership\n3. Upskill HR team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "2223b028-181b-46a0-a846-fa25927ec225",
+    "source": "meeting_notes",
+    "department": "Engineering",
+    "timestamp": "2025-10-15T17:00:00.731921",
+    "text": "Meeting: Fusion Analytics Strategy Review | February 24, 2026\nAttendees: Carlos Mendez, David Kim, Operations leadership\nKey Points:\n- Fusion Analytics is on track relative to roadmap milestones\n- Sales raised concerns about resource allocation for Q3\n- Carlos Mendez presented updated market analysis showing 26% growth opportunity\n- Decision: Increase investment in Fusion Analytics by $10K for next quarter\nAction Items:\n- Carlos Mendez: Share revised timeline by February 14, 2026\n- Operations leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 14, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "9b7d54d3-fcbb-415e-84de-9c9269221d12",
+    "source": "meeting_notes",
+    "department": "Engineering",
+    "timestamp": "2026-01-17T17:00:00.731921",
+    "text": "Meeting: Project Titan Strategy Review | March 11, 2026\nAttendees: David Kim, Elena Rodriguez, Marketing leadership\nKey Points:\n- Project Titan is at risk relative to roadmap milestones\n- HR raised concerns about resource allocation for Q2\n- David Kim presented updated market analysis showing 12% growth opportunity\n- Decision: Increase investment in Project Titan by $45K for next quarter\nAction Items:\n- David Kim: Share revised timeline by March 06, 2026\n- Marketing leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 06, 2026",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "f78db37a-4863-40f2-bd5c-c5685e8d4a6e",
+    "source": "meeting_notes",
+    "department": "Engineering",
+    "timestamp": "2025-10-23T17:00:00.731921",
+    "text": "Meeting: Nexus Platform Strategy Review | February 15, 2026\nAttendees: Marcus Thompson, Sarah Chen, Operations leadership\nKey Points:\n- Nexus Platform is slightly behind relative to roadmap milestones\n- Marketing raised concerns about resource allocation for Q4\n- Marcus Thompson presented updated market analysis showing 7% growth opportunity\n- Decision: Increase investment in Nexus Platform by $49K for next quarter\nAction Items:\n- Marcus Thompson: Share revised timeline by March 02, 2026\n- Operations leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 02, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "e57f47e4-6110-47f4-b424-646956dd83ea",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2026-02-13T17:00:00.731921",
+    "text": "Meeting: Q1 Business Review | March 12, 2026\nAttendees: C-Suite, Finance Heads\nRevenue Performance:\n- Total revenue: $19M vs $11M target (slightly behind)\n- Finance: 38% of quota achieved\n- Marketing: strong performance, 18% above plan\nKey Risks:\n- DataBridge Migration launch delay may impact H1 targets\n- Competitive pressure from NovaStar Group increasing in enterprise segment\n- Talent gap in Finance needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate DataBridge Migration delivery\n2. Strengthen NovaStar Group partnership\n3. Upskill Finance team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "37e3f89c-daf2-46ff-9d69-ff7ed44a6a3b",
+    "source": "meeting_notes",
+    "department": "Engineering",
+    "timestamp": "2025-12-23T17:00:00.731921",
+    "text": "Meeting: Q4 Business Review | February 20, 2026\nAttendees: C-Suite, HR Heads\nRevenue Performance:\n- Total revenue: $9M vs $32M target (on track)\n- HR: 12% of quota achieved\n- Leadership: strong performance, 34% above plan\nKey Risks:\n- Horizon Initiative launch delay may impact H2 targets\n- Competitive pressure from GlobalEdge Partners increasing in enterprise segment\n- Talent gap in HR needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Horizon Initiative delivery\n2. Strengthen GlobalEdge Partners partnership\n3. Upskill HR team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "64051f02-a83d-4866-9d45-66d527ae8319",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2025-12-26T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | March 12, 2026\nAttendees: C-Suite, Marketing Heads\nRevenue Performance:\n- Total revenue: $12M vs $1M target (at risk)\n- Marketing: 9% of quota achieved\n- Leadership: strong performance, 35% above plan\nKey Risks:\n- Project Lighthouse launch delay may impact H1 targets\n- Competitive pressure from GlobalEdge Partners increasing in enterprise segment\n- Talent gap in Marketing needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Lighthouse delivery\n2. Strengthen GlobalEdge Partners partnership\n3. Upskill Marketing team on new platform",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "9968a5f3-e140-4634-a777-fd0b13ec2c92",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2026-01-10T17:00:00.731921",
+    "text": "Meeting: Phoenix Relaunch Strategy Review | February 28, 2026\nAttendees: Marcus Thompson, David Kim, Sales leadership\nKey Points:\n- Phoenix Relaunch is at risk relative to roadmap milestones\n- HR raised concerns about resource allocation for Q1\n- Marcus Thompson presented updated market analysis showing 36% growth opportunity\n- Decision: Increase investment in Phoenix Relaunch by $38K for next quarter\nAction Items:\n- Marcus Thompson: Share revised timeline by February 15, 2026\n- Sales leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 15, 2026",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "4ea292db-86a6-4692-9de3-be87916ad0d1",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2025-11-30T17:00:00.731921",
+    "text": "Meeting: Project Orion Strategy Review | February 24, 2026\nAttendees: Robert Walsh, Robert Walsh, Sales leadership\nKey Points:\n- Project Orion is on track relative to roadmap milestones\n- Marketing raised concerns about resource allocation for Q1\n- Robert Walsh presented updated market analysis showing 6% growth opportunity\n- Decision: Increase investment in Project Orion by $44K for next quarter\nAction Items:\n- Robert Walsh: Share revised timeline by March 05, 2026\n- Sales leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 05, 2026",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "ce72921f-ee4d-4378-a08d-fd827bb77343",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2025-10-20T17:00:00.731921",
+    "text": "Meeting: Q1 Business Review | February 26, 2026\nAttendees: C-Suite, HR Heads\nRevenue Performance:\n- Total revenue: $29M vs $30M target (ahead of schedule)\n- HR: 29% of quota achieved\n- Operations: strong performance, 33% above plan\nKey Risks:\n- Fusion Analytics launch delay may impact H1 targets\n- Competitive pressure from NovaStar Group increasing in enterprise segment\n- Talent gap in HR needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Fusion Analytics delivery\n2. Strengthen NovaStar Group partnership\n3. Upskill HR team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "8dfb41f1-24c1-44da-ac4d-9e4ddff3fc7f",
+    "source": "meeting_notes",
+    "department": "Operations",
+    "timestamp": "2025-12-18T17:00:00.731921",
+    "text": "Meeting: Q4 Business Review | March 05, 2026\nAttendees: C-Suite, Finance Heads\nRevenue Performance:\n- Total revenue: $25M vs $40M target (on track)\n- Finance: 30% of quota achieved\n- Leadership: strong performance, 21% above plan\nKey Risks:\n- Project Titan launch delay may impact H1 targets\n- Competitive pressure from MetaCom Enterprise increasing in enterprise segment\n- Talent gap in Finance needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Titan delivery\n2. Strengthen MetaCom Enterprise partnership\n3. Upskill Finance team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "33a7aa18-8448-4283-91c3-4ae81dde259c",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2026-01-02T17:00:00.731921",
+    "text": "Meeting: DataBridge Migration Strategy Review | March 10, 2026\nAttendees: Aisha Patel, Marcus Thompson, Leadership leadership\nKey Points:\n- DataBridge Migration is ahead of schedule relative to roadmap milestones\n- HR raised concerns about resource allocation for Q1\n- Aisha Patel presented updated market analysis showing 20% growth opportunity\n- Decision: Increase investment in DataBridge Migration by $45K for next quarter\nAction Items:\n- Aisha Patel: Share revised timeline by March 08, 2026\n- Leadership leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 08, 2026",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "6d427c18-c901-48a0-a4f1-915102f0b221",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2026-02-25T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | February 24, 2026\nAttendees: C-Suite, Finance Heads\nRevenue Performance:\n- Total revenue: $33M vs $49M target (ahead of schedule)\n- Finance: 11% of quota achieved\n- HR: strong performance, 18% above plan\nKey Risks:\n- Project Atlas launch delay may impact H2 targets\n- Competitive pressure from Vertex Dynamics increasing in enterprise segment\n- Talent gap in Finance needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Atlas delivery\n2. Strengthen Vertex Dynamics partnership\n3. Upskill Finance team on new platform",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "66181d10-a309-4680-b281-a41258b37f00",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2026-02-01T17:00:00.731921",
+    "text": "Meeting: Project Orion Strategy Review | February 23, 2026\nAttendees: Elena Rodriguez, Sarah Chen, HR leadership\nKey Points:\n- Project Orion is ahead of schedule relative to roadmap milestones\n- Finance raised concerns about resource allocation for Q1\n- Elena Rodriguez presented updated market analysis showing 9% growth opportunity\n- Decision: Increase investment in Project Orion by $31K for next quarter\nAction Items:\n- Elena Rodriguez: Share revised timeline by February 10, 2026\n- HR leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 10, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "b523027b-96fc-4369-a05b-dabe3ecd3b8c",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2026-03-10T17:00:00.731921",
+    "text": "Meeting: CloudShift Strategy Review | March 09, 2026\nAttendees: Aisha Patel, Elena Rodriguez, Finance leadership\nKey Points:\n- CloudShift is at risk relative to roadmap milestones\n- Finance raised concerns about resource allocation for Q1\n- Aisha Patel presented updated market analysis showing 18% growth opportunity\n- Decision: Increase investment in CloudShift by $35K for next quarter\nAction Items:\n- Aisha Patel: Share revised timeline by February 25, 2026\n- Finance leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 25, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "5041d610-4b1c-44b0-abe8-9d994d4e7c1a",
+    "source": "meeting_notes",
+    "department": "Finance",
+    "timestamp": "2026-01-05T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | March 08, 2026\nAttendees: C-Suite, Operations Heads\nRevenue Performance:\n- Total revenue: $16M vs $8M target (ahead of schedule)\n- Operations: 21% of quota achieved\n- Marketing: strong performance, 43% above plan\nKey Risks:\n- CloudShift launch delay may impact H1 targets\n- Competitive pressure from GlobalEdge Partners increasing in enterprise segment\n- Talent gap in Operations needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate CloudShift delivery\n2. Strengthen GlobalEdge Partners partnership\n3. Upskill Operations team on new platform",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "21803dbf-ef9c-44b3-9e42-491477d6f13a",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2025-10-14T17:00:00.731921",
+    "text": "Meeting: Nexus Platform Strategy Review | February 22, 2026\nAttendees: Priya Sharma, Elena Rodriguez, Sales leadership\nKey Points:\n- Nexus Platform is on track relative to roadmap milestones\n- Engineering raised concerns about resource allocation for Q1\n- Priya Sharma presented updated market analysis showing 8% growth opportunity\n- Decision: Increase investment in Nexus Platform by $20K for next quarter\nAction Items:\n- Priya Sharma: Share revised timeline by February 08, 2026\n- Sales leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 08, 2026",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "6a6e679e-2686-4c98-907d-12ec22258f11",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2025-10-14T17:00:00.731921",
+    "text": "Meeting: Q4 Business Review | February 16, 2026\nAttendees: C-Suite, Sales Heads\nRevenue Performance:\n- Total revenue: $14M vs $18M target (on track)\n- Sales: 18% of quota achieved\n- Engineering: strong performance, 14% above plan\nKey Risks:\n- Project Titan launch delay may impact H2 targets\n- Competitive pressure from Pinnacle Solutions increasing in enterprise segment\n- Talent gap in Sales needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Titan delivery\n2. Strengthen Pinnacle Solutions partnership\n3. Upskill Sales team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "44a35f50-22a7-451e-88ea-3ad89ae7c7eb",
+    "source": "meeting_notes",
+    "department": "Operations",
+    "timestamp": "2026-01-07T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | March 03, 2026\nAttendees: C-Suite, HR Heads\nRevenue Performance:\n- Total revenue: $45M vs $43M target (ahead of schedule)\n- HR: 43% of quota achieved\n- Sales: strong performance, 7% above plan\nKey Risks:\n- Project Titan launch delay may impact H1 targets\n- Competitive pressure from Pinnacle Solutions increasing in enterprise segment\n- Talent gap in HR needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Titan delivery\n2. Strengthen Pinnacle Solutions partnership\n3. Upskill HR team on new platform",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "dde2bfb1-9cdc-48e5-893d-89393197dd71",
+    "source": "meeting_notes",
+    "department": "Operations",
+    "timestamp": "2025-10-27T17:00:00.731921",
+    "text": "Meeting: CloudShift Strategy Review | February 20, 2026\nAttendees: Yuki Tanaka, Yuki Tanaka, HR leadership\nKey Points:\n- CloudShift is ahead of schedule relative to roadmap milestones\n- HR raised concerns about resource allocation for Q2\n- Yuki Tanaka presented updated market analysis showing 45% growth opportunity\n- Decision: Increase investment in CloudShift by $3K for next quarter\nAction Items:\n- Yuki Tanaka: Share revised timeline by February 23, 2026\n- HR leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 23, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "f6fe901b-3369-4144-862c-dcb2c6cc966a",
+    "source": "meeting_notes",
+    "department": "Finance",
+    "timestamp": "2026-03-01T17:00:00.731921",
+    "text": "Meeting: DataBridge Migration Strategy Review | February 25, 2026\nAttendees: Aisha Patel, Carlos Mendez, Marketing leadership\nKey Points:\n- DataBridge Migration is on track relative to roadmap milestones\n- Operations raised concerns about resource allocation for Q4\n- Aisha Patel presented updated market analysis showing 16% growth opportunity\n- Decision: Increase investment in DataBridge Migration by $1K for next quarter\nAction Items:\n- Aisha Patel: Share revised timeline by March 06, 2026\n- Marketing leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 06, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "14d14294-0478-4f8e-adb5-7cee08d964c8",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2025-11-22T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | February 13, 2026\nAttendees: C-Suite, Operations Heads\nRevenue Performance:\n- Total revenue: $26M vs $25M target (slightly behind)\n- Operations: 10% of quota achieved\n- Sales: strong performance, 31% above plan\nKey Risks:\n- DataBridge Migration launch delay may impact H1 targets\n- Competitive pressure from Pinnacle Solutions increasing in enterprise segment\n- Talent gap in Operations needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate DataBridge Migration delivery\n2. Strengthen Pinnacle Solutions partnership\n3. Upskill Operations team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "78b44e11-5fab-445a-825c-1b72a54928c5",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2025-10-19T17:00:00.731921",
+    "text": "Meeting: CloudShift Strategy Review | March 09, 2026\nAttendees: Carlos Mendez, Aisha Patel, Finance leadership\nKey Points:\n- CloudShift is ahead of schedule relative to roadmap milestones\n- HR raised concerns about resource allocation for Q2\n- Carlos Mendez presented updated market analysis showing 38% growth opportunity\n- Decision: Increase investment in CloudShift by $44K for next quarter\nAction Items:\n- Carlos Mendez: Share revised timeline by March 02, 2026\n- Finance leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 02, 2026",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "5beeef77-00da-4ee3-b129-7f236dbb1df2",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2025-10-20T17:00:00.731921",
+    "text": "Meeting: Project Lighthouse Strategy Review | February 22, 2026\nAttendees: James O'Brien, Tom Bradley, HR leadership\nKey Points:\n- Project Lighthouse is at risk relative to roadmap milestones\n- Marketing raised concerns about resource allocation for Q2\n- James O'Brien presented updated market analysis showing 6% growth opportunity\n- Decision: Increase investment in Project Lighthouse by $40K for next quarter\nAction Items:\n- James O'Brien: Share revised timeline by February 16, 2026\n- HR leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 16, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "1e15d3cd-2a00-4b09-8018-fb63e696d49f",
+    "source": "quarterly_report",
+    "department": "Leadership",
+    "timestamp": "2026-02-21T17:00:00.732724",
+    "text": "NovaStar Group Q1 2025 Business Performance Update\n\nExecutive Summary:\nThis quarter demonstrated mixed performance across key business metrics. Total revenue reached $23M, representing 8% growth year-over-year. Nexus Platform continues to be a strategic priority with strong customer adoption.\n\nDepartmental Highlights:\n- Engineering: Successfully delivered 26% of planned features. Technical debt reduction initiative is showing measurable improvements.\n- Sales: Closed 24 new enterprise accounts. Pipeline looks at risk for next quarter.\n- HR: Employee engagement score at 62%. Voluntary attrition at 5%.\n- Finance: Operating margin improved to 12%. Cash position remains strong.\n\nStrategic Initiatives:\nNexus Platform implementation is on track to deliver 40% operational efficiency gains. Leadership remains committed to the long-term vision and investment strategy.\n\nOutlook:\nWe enter Q1 with moderate confidence. Key focus areas include accelerating Nexus Platform rollout, deepening NovaStar Group partnership, and continuing to invest in our people and technology infrastructure.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "69fc2580-ae44-4b09-b8a8-73807b7400f7",
+    "source": "quarterly_report",
+    "department": "Leadership",
+    "timestamp": "2025-10-21T17:00:00.732724",
+    "text": "NovaStar Group Q3 2025 Business Performance Update\n\nExecutive Summary:\nThis quarter demonstrated mixed performance across key business metrics. Total revenue reached $28M, representing 10% growth year-over-year. Fusion Analytics continues to be a strategic priority with strong customer adoption.\n\nDepartmental Highlights:\n- Engineering: Successfully delivered 25% of planned features. Technical debt reduction initiative is showing measurable improvements.\n- Sales: Closed 11 new enterprise accounts. Pipeline looks at risk for next quarter.\n- HR: Employee engagement score at 67%. Voluntary attrition at 13%.\n- Finance: Operating margin improved to 22%. Cash position remains strong.\n\nStrategic Initiatives:\nFusion Analytics implementation is on track to deliver 43% operational efficiency gains. Leadership remains committed to the long-term vision and investment strategy.\n\nOutlook:\nWe enter Q4 with strong confidence. Key focus areas include accelerating Fusion Analytics rollout, deepening NovaStar Group partnership, and continuing to invest in our people and technology infrastructure.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "408e96d0-8616-4d76-b72c-fbf9e935b0ef",
+    "source": "quarterly_report",
+    "department": "Leadership",
+    "timestamp": "2026-03-11T17:00:00.732724",
+    "text": "Vertex Dynamics Q3 2025 Business Performance Update\n\nExecutive Summary:\nThis quarter demonstrated mixed performance across key business metrics. Total revenue reached $4M, representing 40% growth year-over-year. Project Lighthouse continues to be a strategic priority with strong customer adoption.\n\nDepartmental Highlights:\n- Engineering: Successfully delivered 45% of planned features. Technical debt reduction initiative is showing measurable improvements.\n- Sales: Closed 7 new enterprise accounts. Pipeline looks at risk for next quarter.\n- HR: Employee engagement score at 63%. Voluntary attrition at 14%.\n- Finance: Operating margin improved to 19%. Cash position remains strong.\n\nStrategic Initiatives:\nProject Lighthouse implementation is on track to deliver 38% operational efficiency gains. Leadership remains committed to the long-term vision and investment strategy.\n\nOutlook:\nWe enter Q4 with cautious confidence. Key focus areas include accelerating Project Lighthouse rollout, deepening Vertex Dynamics partnership, and continuing to invest in our people and technology infrastructure.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "edf9c64a-c482-45c7-a4f0-fae970d4fb0c",
+    "source": "quarterly_report",
+    "department": "Leadership",
+    "timestamp": "2025-12-09T17:00:00.732724",
+    "text": "Pinnacle Solutions Q4 2025 Business Performance Update\n\nExecutive Summary:\nThis quarter demonstrated solid performance across key business metrics. Total revenue reached $14M, representing 14% growth year-over-year. Horizon Initiative continues to be a strategic priority with strong customer adoption.\n\nDepartmental Highlights:\n- Engineering: Successfully delivered 12% of planned features. Technical debt reduction initiative is showing measurable improvements.\n- Sales: Closed 8 new enterprise accounts. Pipeline looks ahead of schedule for next quarter.\n- HR: Employee engagement score at 70%. Voluntary attrition at 7%.\n- Finance: Operating margin improved to 35%. Cash position remains strong.\n\nStrategic Initiatives:\nHorizon Initiative implementation is on track to deliver 15% operational efficiency gains. Leadership remains committed to the long-term vision and investment strategy.\n\nOutlook:\nWe enter Q4 with high confidence. Key focus areas include accelerating Horizon Initiative rollout, deepening Pinnacle Solutions partnership, and continuing to invest in our people and technology infrastructure.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "b2592d04-e4cf-4690-a1f3-ef5670f0f5b2",
+    "source": "quarterly_report",
+    "department": "Leadership",
+    "timestamp": "2026-01-13T17:00:00.732724",
+    "text": "MetaCom Enterprise Q3 2025 Business Performance Update\n\nExecutive Summary:\nThis quarter demonstrated challenging performance across key business metrics. Total revenue reached $7M, representing 12% growth year-over-year. CloudShift continues to be a strategic priority with strong customer adoption.\n\nDepartmental Highlights:\n- Engineering: Successfully delivered 30% of planned features. Technical debt reduction initiative is showing measurable improvements.\n- Sales: Closed 7 new enterprise accounts. Pipeline looks at risk for next quarter.\n- HR: Employee engagement score at 61%. Voluntary attrition at 7%.\n- Finance: Operating margin improved to 14%. Cash position remains strong.\n\nStrategic Initiatives:\nCloudShift implementation is on track to deliver 47% operational efficiency gains. Leadership remains committed to the long-term vision and investment strategy.\n\nOutlook:\nWe enter Q1 with strong confidence. Key focus areas include accelerating CloudShift rollout, deepening MetaCom Enterprise partnership, and continuing to invest in our people and technology infrastructure.",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "df2e6102-51b1-4f1f-a1de-4068a25f397d",
+    "source": "quarterly_report",
+    "department": "Leadership",
+    "timestamp": "2025-03-25T17:00:00.732724",
+    "text": "MetaCom Enterprise Q2 2025 Business Performance Update\n\nExecutive Summary:\nThis quarter demonstrated challenging performance across key business metrics. Total revenue reached $36M, representing 25% growth year-over-year. DataBridge Migration continues to be a strategic priority with strong customer adoption.\n\nDepartmental Highlights:\n- Engineering: Successfully delivered 8% of planned features. Technical debt reduction initiative is showing measurable improvements.\n- Sales: Closed 15 new enterprise accounts. Pipeline looks slightly behind for next quarter.\n- HR: Employee engagement score at 65%. Voluntary attrition at 13%.\n- Finance: Operating margin improved to 24%. Cash position remains strong.\n\nStrategic Initiatives:\nDataBridge Migration implementation is on track to deliver 14% operational efficiency gains. Leadership remains committed to the long-term vision and investment strategy.\n\nOutlook:\nWe enter Q1 with high confidence. Key focus areas include accelerating DataBridge Migration rollout, deepening MetaCom Enterprise partnership, and continuing to invest in our people and technology infrastructure.",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "445ee5fd-4b36-4bff-9b97-989c6347898a",
+    "source": "quarterly_report",
+    "department": "Leadership",
+    "timestamp": "2025-11-13T17:00:00.732724",
+    "text": "MetaCom Enterprise Q1 2025 Business Performance Update\n\nExecutive Summary:\nThis quarter demonstrated challenging performance across key business metrics. Total revenue reached $9M, representing 32% growth year-over-year. CloudShift continues to be a strategic priority with strong customer adoption.\n\nDepartmental Highlights:\n- Engineering: Successfully delivered 24% of planned features. Technical debt reduction initiative is showing measurable improvements.\n- Sales: Closed 24 new enterprise accounts. Pipeline looks at risk for next quarter.\n- HR: Employee engagement score at 66%. Voluntary attrition at 12%.\n- Finance: Operating margin improved to 23%. Cash position remains strong.\n\nStrategic Initiatives:\nCloudShift implementation is on track to deliver 48% operational efficiency gains. Leadership remains committed to the long-term vision and investment strategy.\n\nOutlook:\nWe enter Q3 with moderate confidence. Key focus areas include accelerating CloudShift rollout, deepening MetaCom Enterprise partnership, and continuing to invest in our people and technology infrastructure.",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "b8ff816a-0f74-4c65-9153-ac5b09a37d87",
+    "source": "quarterly_report",
+    "department": "Leadership",
+    "timestamp": "2025-10-24T17:00:00.732724",
+    "text": "GlobalEdge Partners Q4 2025 Business Performance Update\n\nExecutive Summary:\nThis quarter demonstrated mixed performance across key business metrics. Total revenue reached $42M, representing 37% growth year-over-year. Horizon Initiative continues to be a strategic priority with strong customer adoption.\n\nDepartmental Highlights:\n- Engineering: Successfully delivered 26% of planned features. Technical debt reduction initiative is showing measurable improvements.\n- Sales: Closed 25 new enterprise accounts. Pipeline looks on track for next quarter.\n- HR: Employee engagement score at 69%. Voluntary attrition at 9%.\n- Finance: Operating margin improved to 27%. Cash position remains strong.\n\nStrategic Initiatives:\nHorizon Initiative implementation is on track to deliver 24% operational efficiency gains. Leadership remains committed to the long-term vision and investment strategy.\n\nOutlook:\nWe enter Q1 with moderate confidence. Key focus areas include accelerating Horizon Initiative rollout, deepening GlobalEdge Partners partnership, and continuing to invest in our people and technology infrastructure.",
+    "sentiment_hint": "positive"
+  }
+]

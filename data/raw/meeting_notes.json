@@ -1,0 +1,242 @@
+[
+  {
+    "id": "eef6a384-8e01-4d46-b8aa-a720a17ba71c",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2026-01-16T17:00:00.731921",
+    "text": "Meeting: Fusion Analytics Strategy Review | February 20, 2026\nAttendees: Elena Rodriguez, Marcus Thompson, Engineering leadership\nKey Points:\n- Fusion Analytics is at risk relative to roadmap milestones\n- Leadership raised concerns about resource allocation for Q3\n- Elena Rodriguez presented updated market analysis showing 39% growth opportunity\n- Decision: Increase investment in Fusion Analytics by $31K for next quarter\nAction Items:\n- Elena Rodriguez: Share revised timeline by February 07, 2026\n- Engineering leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 07, 2026",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "e2fb46ec-2908-4d58-b131-7a592ee0fe22",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2026-01-19T17:00:00.731921",
+    "text": "Meeting: Fusion Analytics Strategy Review | March 15, 2026\nAttendees: Marcus Thompson, Elena Rodriguez, Engineering leadership\nKey Points:\n- Fusion Analytics is at risk relative to roadmap milestones\n- Leadership raised concerns about resource allocation for Q3\n- Marcus Thompson presented updated market analysis showing 8% growth opportunity\n- Decision: Increase investment in Fusion Analytics by $38K for next quarter\nAction Items:\n- Marcus Thompson: Share revised timeline by March 06, 2026\n- Engineering leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 06, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "a1f5ac9b-fde1-453e-8916-68d475d55a64",
+    "source": "meeting_notes",
+    "department": "Operations",
+    "timestamp": "2026-01-02T17:00:00.731921",
+    "text": "Meeting: DataBridge Migration Strategy Review | March 02, 2026\nAttendees: Aisha Patel, Priya Sharma, Marketing leadership\nKey Points:\n- DataBridge Migration is at risk relative to roadmap milestones\n- Operations raised concerns about resource allocation for Q3\n- Aisha Patel presented updated market analysis showing 27% growth opportunity\n- Decision: Increase investment in DataBridge Migration by $36K for next quarter\nAction Items:\n- Aisha Patel: Share revised timeline by February 11, 2026\n- Marketing leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 11, 2026",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "511c6852-c906-448f-992e-231bbf0e1911",
+    "source": "meeting_notes",
+    "department": "Operations",
+    "timestamp": "2025-12-22T17:00:00.731921",
+    "text": "Meeting: Project Lighthouse Strategy Review | February 25, 2026\nAttendees: Carlos Mendez, Marcus Thompson, Sales leadership\nKey Points:\n- Project Lighthouse is slightly behind relative to roadmap milestones\n- Sales raised concerns about resource allocation for Q1\n- Carlos Mendez presented updated market analysis showing 5% growth opportunity\n- Decision: Increase investment in Project Lighthouse by $27K for next quarter\nAction Items:\n- Carlos Mendez: Share revised timeline by February 12, 2026\n- Sales leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 12, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "f940f31a-8078-49ab-b491-5a75104c7e59",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2026-03-11T17:00:00.731921",
+    "text": "Meeting: Q4 Business Review | February 22, 2026\nAttendees: C-Suite, HR Heads\nRevenue Performance:\n- Total revenue: $41M vs $41M target (ahead of schedule)\n- HR: 5% of quota achieved\n- Finance: strong performance, 14% above plan\nKey Risks:\n- Project Atlas launch delay may impact H1 targets\n- Competitive pressure from Pinnacle Solutions increasing in enterprise segment\n- Talent gap in HR needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Atlas delivery\n2. Strengthen Pinnacle Solutions partnership\n3. Upskill HR team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "6ca530a5-2aec-4a46-b4b1-46ab669afd42",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2026-03-12T17:00:00.731921",
+    "text": "Meeting: Horizon Initiative Strategy Review | March 10, 2026\nAttendees: Fatima Al-Hassan, Elena Rodriguez, Leadership leadership\nKey Points:\n- Horizon Initiative is on track relative to roadmap milestones\n- Engineering raised concerns about resource allocation for Q4\n- Fatima Al-Hassan presented updated market analysis showing 45% growth opportunity\n- Decision: Increase investment in Horizon Initiative by $24K for next quarter\nAction Items:\n- Fatima Al-Hassan: Share revised timeline by February 18, 2026\n- Leadership leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 18, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "7659e863-41eb-4834-8204-32dfc1dda167",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2026-03-13T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | March 05, 2026\nAttendees: C-Suite, HR Heads\nRevenue Performance:\n- Total revenue: $12M vs $49M target (ahead of schedule)\n- HR: 37% of quota achieved\n- Marketing: strong performance, 17% above plan\nKey Risks:\n- Phoenix Relaunch launch delay may impact H1 targets\n- Competitive pressure from Pinnacle Solutions increasing in enterprise segment\n- Talent gap in HR needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Phoenix Relaunch delivery\n2. Strengthen Pinnacle Solutions partnership\n3. Upskill HR team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "2223b028-181b-46a0-a846-fa25927ec225",
+    "source": "meeting_notes",
+    "department": "Engineering",
+    "timestamp": "2025-10-15T17:00:00.731921",
+    "text": "Meeting: Fusion Analytics Strategy Review | February 24, 2026\nAttendees: Carlos Mendez, David Kim, Operations leadership\nKey Points:\n- Fusion Analytics is on track relative to roadmap milestones\n- Sales raised concerns about resource allocation for Q3\n- Carlos Mendez presented updated market analysis showing 26% growth opportunity\n- Decision: Increase investment in Fusion Analytics by $10K for next quarter\nAction Items:\n- Carlos Mendez: Share revised timeline by February 14, 2026\n- Operations leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 14, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "9b7d54d3-fcbb-415e-84de-9c9269221d12",
+    "source": "meeting_notes",
+    "department": "Engineering",
+    "timestamp": "2026-01-17T17:00:00.731921",
+    "text": "Meeting: Project Titan Strategy Review | March 11, 2026\nAttendees: David Kim, Elena Rodriguez, Marketing leadership\nKey Points:\n- Project Titan is at risk relative to roadmap milestones\n- HR raised concerns about resource allocation for Q2\n- David Kim presented updated market analysis showing 12% growth opportunity\n- Decision: Increase investment in Project Titan by $45K for next quarter\nAction Items:\n- David Kim: Share revised timeline by March 06, 2026\n- Marketing leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 06, 2026",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "f78db37a-4863-40f2-bd5c-c5685e8d4a6e",
+    "source": "meeting_notes",
+    "department": "Engineering",
+    "timestamp": "2025-10-23T17:00:00.731921",
+    "text": "Meeting: Nexus Platform Strategy Review | February 15, 2026\nAttendees: Marcus Thompson, Sarah Chen, Operations leadership\nKey Points:\n- Nexus Platform is slightly behind relative to roadmap milestones\n- Marketing raised concerns about resource allocation for Q4\n- Marcus Thompson presented updated market analysis showing 7% growth opportunity\n- Decision: Increase investment in Nexus Platform by $49K for next quarter\nAction Items:\n- Marcus Thompson: Share revised timeline by March 02, 2026\n- Operations leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 02, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "e57f47e4-6110-47f4-b424-646956dd83ea",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2026-02-13T17:00:00.731921",
+    "text": "Meeting: Q1 Business Review | March 12, 2026\nAttendees: C-Suite, Finance Heads\nRevenue Performance:\n- Total revenue: $19M vs $11M target (slightly behind)\n- Finance: 38% of quota achieved\n- Marketing: strong performance, 18% above plan\nKey Risks:\n- DataBridge Migration launch delay may impact H1 targets\n- Competitive pressure from NovaStar Group increasing in enterprise segment\n- Talent gap in Finance needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate DataBridge Migration delivery\n2. Strengthen NovaStar Group partnership\n3. Upskill Finance team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "37e3f89c-daf2-46ff-9d69-ff7ed44a6a3b",
+    "source": "meeting_notes",
+    "department": "Engineering",
+    "timestamp": "2025-12-23T17:00:00.731921",
+    "text": "Meeting: Q4 Business Review | February 20, 2026\nAttendees: C-Suite, HR Heads\nRevenue Performance:\n- Total revenue: $9M vs $32M target (on track)\n- HR: 12% of quota achieved\n- Leadership: strong performance, 34% above plan\nKey Risks:\n- Horizon Initiative launch delay may impact H2 targets\n- Competitive pressure from GlobalEdge Partners increasing in enterprise segment\n- Talent gap in HR needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Horizon Initiative delivery\n2. Strengthen GlobalEdge Partners partnership\n3. Upskill HR team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "64051f02-a83d-4866-9d45-66d527ae8319",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2025-12-26T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | March 12, 2026\nAttendees: C-Suite, Marketing Heads\nRevenue Performance:\n- Total revenue: $12M vs $1M target (at risk)\n- Marketing: 9% of quota achieved\n- Leadership: strong performance, 35% above plan\nKey Risks:\n- Project Lighthouse launch delay may impact H1 targets\n- Competitive pressure from GlobalEdge Partners increasing in enterprise segment\n- Talent gap in Marketing needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Lighthouse delivery\n2. Strengthen GlobalEdge Partners partnership\n3. Upskill Marketing team on new platform",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "9968a5f3-e140-4634-a777-fd0b13ec2c92",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2026-01-10T17:00:00.731921",
+    "text": "Meeting: Phoenix Relaunch Strategy Review | February 28, 2026\nAttendees: Marcus Thompson, David Kim, Sales leadership\nKey Points:\n- Phoenix Relaunch is at risk relative to roadmap milestones\n- HR raised concerns about resource allocation for Q1\n- Marcus Thompson presented updated market analysis showing 36% growth opportunity\n- Decision: Increase investment in Phoenix Relaunch by $38K for next quarter\nAction Items:\n- Marcus Thompson: Share revised timeline by February 15, 2026\n- Sales leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 15, 2026",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "4ea292db-86a6-4692-9de3-be87916ad0d1",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2025-11-30T17:00:00.731921",
+    "text": "Meeting: Project Orion Strategy Review | February 24, 2026\nAttendees: Robert Walsh, Robert Walsh, Sales leadership\nKey Points:\n- Project Orion is on track relative to roadmap milestones\n- Marketing raised concerns about resource allocation for Q1\n- Robert Walsh presented updated market analysis showing 6% growth opportunity\n- Decision: Increase investment in Project Orion by $44K for next quarter\nAction Items:\n- Robert Walsh: Share revised timeline by March 05, 2026\n- Sales leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 05, 2026",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "ce72921f-ee4d-4378-a08d-fd827bb77343",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2025-10-20T17:00:00.731921",
+    "text": "Meeting: Q1 Business Review | February 26, 2026\nAttendees: C-Suite, HR Heads\nRevenue Performance:\n- Total revenue: $29M vs $30M target (ahead of schedule)\n- HR: 29% of quota achieved\n- Operations: strong performance, 33% above plan\nKey Risks:\n- Fusion Analytics launch delay may impact H1 targets\n- Competitive pressure from NovaStar Group increasing in enterprise segment\n- Talent gap in HR needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Fusion Analytics delivery\n2. Strengthen NovaStar Group partnership\n3. Upskill HR team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "8dfb41f1-24c1-44da-ac4d-9e4ddff3fc7f",
+    "source": "meeting_notes",
+    "department": "Operations",
+    "timestamp": "2025-12-18T17:00:00.731921",
+    "text": "Meeting: Q4 Business Review | March 05, 2026\nAttendees: C-Suite, Finance Heads\nRevenue Performance:\n- Total revenue: $25M vs $40M target (on track)\n- Finance: 30% of quota achieved\n- Leadership: strong performance, 21% above plan\nKey Risks:\n- Project Titan launch delay may impact H1 targets\n- Competitive pressure from MetaCom Enterprise increasing in enterprise segment\n- Talent gap in Finance needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Titan delivery\n2. Strengthen MetaCom Enterprise partnership\n3. Upskill Finance team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "33a7aa18-8448-4283-91c3-4ae81dde259c",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2026-01-02T17:00:00.731921",
+    "text": "Meeting: DataBridge Migration Strategy Review | March 10, 2026\nAttendees: Aisha Patel, Marcus Thompson, Leadership leadership\nKey Points:\n- DataBridge Migration is ahead of schedule relative to roadmap milestones\n- HR raised concerns about resource allocation for Q1\n- Aisha Patel presented updated market analysis showing 20% growth opportunity\n- Decision: Increase investment in DataBridge Migration by $45K for next quarter\nAction Items:\n- Aisha Patel: Share revised timeline by March 08, 2026\n- Leadership leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 08, 2026",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "6d427c18-c901-48a0-a4f1-915102f0b221",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2026-02-25T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | February 24, 2026\nAttendees: C-Suite, Finance Heads\nRevenue Performance:\n- Total revenue: $33M vs $49M target (ahead of schedule)\n- Finance: 11% of quota achieved\n- HR: strong performance, 18% above plan\nKey Risks:\n- Project Atlas launch delay may impact H2 targets\n- Competitive pressure from Vertex Dynamics increasing in enterprise segment\n- Talent gap in Finance needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Atlas delivery\n2. Strengthen Vertex Dynamics partnership\n3. Upskill Finance team on new platform",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "66181d10-a309-4680-b281-a41258b37f00",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2026-02-01T17:00:00.731921",
+    "text": "Meeting: Project Orion Strategy Review | February 23, 2026\nAttendees: Elena Rodriguez, Sarah Chen, HR leadership\nKey Points:\n- Project Orion is ahead of schedule relative to roadmap milestones\n- Finance raised concerns about resource allocation for Q1\n- Elena Rodriguez presented updated market analysis showing 9% growth opportunity\n- Decision: Increase investment in Project Orion by $31K for next quarter\nAction Items:\n- Elena Rodriguez: Share revised timeline by February 10, 2026\n- HR leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 10, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "b523027b-96fc-4369-a05b-dabe3ecd3b8c",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2026-03-10T17:00:00.731921",
+    "text": "Meeting: CloudShift Strategy Review | March 09, 2026\nAttendees: Aisha Patel, Elena Rodriguez, Finance leadership\nKey Points:\n- CloudShift is at risk relative to roadmap milestones\n- Finance raised concerns about resource allocation for Q1\n- Aisha Patel presented updated market analysis showing 18% growth opportunity\n- Decision: Increase investment in CloudShift by $35K for next quarter\nAction Items:\n- Aisha Patel: Share revised timeline by February 25, 2026\n- Finance leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 25, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "5041d610-4b1c-44b0-abe8-9d994d4e7c1a",
+    "source": "meeting_notes",
+    "department": "Finance",
+    "timestamp": "2026-01-05T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | March 08, 2026\nAttendees: C-Suite, Operations Heads\nRevenue Performance:\n- Total revenue: $16M vs $8M target (ahead of schedule)\n- Operations: 21% of quota achieved\n- Marketing: strong performance, 43% above plan\nKey Risks:\n- CloudShift launch delay may impact H1 targets\n- Competitive pressure from GlobalEdge Partners increasing in enterprise segment\n- Talent gap in Operations needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate CloudShift delivery\n2. Strengthen GlobalEdge Partners partnership\n3. Upskill Operations team on new platform",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "21803dbf-ef9c-44b3-9e42-491477d6f13a",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2025-10-14T17:00:00.731921",
+    "text": "Meeting: Nexus Platform Strategy Review | February 22, 2026\nAttendees: Priya Sharma, Elena Rodriguez, Sales leadership\nKey Points:\n- Nexus Platform is on track relative to roadmap milestones\n- Engineering raised concerns about resource allocation for Q1\n- Priya Sharma presented updated market analysis showing 8% growth opportunity\n- Decision: Increase investment in Nexus Platform by $20K for next quarter\nAction Items:\n- Priya Sharma: Share revised timeline by February 08, 2026\n- Sales leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 08, 2026",
+    "sentiment_hint": "positive"
+  },
+  {
+    "id": "6a6e679e-2686-4c98-907d-12ec22258f11",
+    "source": "meeting_notes",
+    "department": "Marketing",
+    "timestamp": "2025-10-14T17:00:00.731921",
+    "text": "Meeting: Q4 Business Review | February 16, 2026\nAttendees: C-Suite, Sales Heads\nRevenue Performance:\n- Total revenue: $14M vs $18M target (on track)\n- Sales: 18% of quota achieved\n- Engineering: strong performance, 14% above plan\nKey Risks:\n- Project Titan launch delay may impact H2 targets\n- Competitive pressure from Pinnacle Solutions increasing in enterprise segment\n- Talent gap in Sales needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Titan delivery\n2. Strengthen Pinnacle Solutions partnership\n3. Upskill Sales team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "44a35f50-22a7-451e-88ea-3ad89ae7c7eb",
+    "source": "meeting_notes",
+    "department": "Operations",
+    "timestamp": "2026-01-07T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | March 03, 2026\nAttendees: C-Suite, HR Heads\nRevenue Performance:\n- Total revenue: $45M vs $43M target (ahead of schedule)\n- HR: 43% of quota achieved\n- Sales: strong performance, 7% above plan\nKey Risks:\n- Project Titan launch delay may impact H1 targets\n- Competitive pressure from Pinnacle Solutions increasing in enterprise segment\n- Talent gap in HR needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate Project Titan delivery\n2. Strengthen Pinnacle Solutions partnership\n3. Upskill HR team on new platform",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "dde2bfb1-9cdc-48e5-893d-89393197dd71",
+    "source": "meeting_notes",
+    "department": "Operations",
+    "timestamp": "2025-10-27T17:00:00.731921",
+    "text": "Meeting: CloudShift Strategy Review | February 20, 2026\nAttendees: Yuki Tanaka, Yuki Tanaka, HR leadership\nKey Points:\n- CloudShift is ahead of schedule relative to roadmap milestones\n- HR raised concerns about resource allocation for Q2\n- Yuki Tanaka presented updated market analysis showing 45% growth opportunity\n- Decision: Increase investment in CloudShift by $3K for next quarter\nAction Items:\n- Yuki Tanaka: Share revised timeline by February 23, 2026\n- HR leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 23, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "f6fe901b-3369-4144-862c-dcb2c6cc966a",
+    "source": "meeting_notes",
+    "department": "Finance",
+    "timestamp": "2026-03-01T17:00:00.731921",
+    "text": "Meeting: DataBridge Migration Strategy Review | February 25, 2026\nAttendees: Aisha Patel, Carlos Mendez, Marketing leadership\nKey Points:\n- DataBridge Migration is on track relative to roadmap milestones\n- Operations raised concerns about resource allocation for Q4\n- Aisha Patel presented updated market analysis showing 16% growth opportunity\n- Decision: Increase investment in DataBridge Migration by $1K for next quarter\nAction Items:\n- Aisha Patel: Share revised timeline by March 06, 2026\n- Marketing leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 06, 2026",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "14d14294-0478-4f8e-adb5-7cee08d964c8",
+    "source": "meeting_notes",
+    "department": "Sales",
+    "timestamp": "2025-11-22T17:00:00.731921",
+    "text": "Meeting: Q3 Business Review | February 13, 2026\nAttendees: C-Suite, Operations Heads\nRevenue Performance:\n- Total revenue: $26M vs $25M target (slightly behind)\n- Operations: 10% of quota achieved\n- Sales: strong performance, 31% above plan\nKey Risks:\n- DataBridge Migration launch delay may impact H1 targets\n- Competitive pressure from Pinnacle Solutions increasing in enterprise segment\n- Talent gap in Operations needs urgent attention\nStrategic Priorities for Next Quarter:\n1. Accelerate DataBridge Migration delivery\n2. Strengthen Pinnacle Solutions partnership\n3. Upskill Operations team on new platform",
+    "sentiment_hint": "neutral"
+  },
+  {
+    "id": "78b44e11-5fab-445a-825c-1b72a54928c5",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2025-10-19T17:00:00.731921",
+    "text": "Meeting: CloudShift Strategy Review | March 09, 2026\nAttendees: Carlos Mendez, Aisha Patel, Finance leadership\nKey Points:\n- CloudShift is ahead of schedule relative to roadmap milestones\n- HR raised concerns about resource allocation for Q2\n- Carlos Mendez presented updated market analysis showing 38% growth opportunity\n- Decision: Increase investment in CloudShift by $44K for next quarter\nAction Items:\n- Carlos Mendez: Share revised timeline by March 02, 2026\n- Finance leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for March 02, 2026",
+    "sentiment_hint": "negative"
+  },
+  {
+    "id": "5beeef77-00da-4ee3-b129-7f236dbb1df2",
+    "source": "meeting_notes",
+    "department": "Leadership",
+    "timestamp": "2025-10-20T17:00:00.731921",
+    "text": "Meeting: Project Lighthouse Strategy Review | February 22, 2026\nAttendees: James O'Brien, Tom Bradley, HR leadership\nKey Points:\n- Project Lighthouse is at risk relative to roadmap milestones\n- Marketing raised concerns about resource allocation for Q2\n- James O'Brien presented updated market analysis showing 6% growth opportunity\n- Decision: Increase investment in Project Lighthouse by $40K for next quarter\nAction Items:\n- James O'Brien: Share revised timeline by February 16, 2026\n- HR leads: Provide headcount plan by EOW\nNext Steps: Follow-up call scheduled for February 16, 2026",
+    "sentiment_hint": "neutral"
+  }
+]

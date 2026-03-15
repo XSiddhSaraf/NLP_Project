@@ -1,0 +1,5 @@
+source,doc_count,avg_sentiment
+quarterly_report,8,0.7816375
+meeting_notes,30,0.65762
+email,80,0.27918875
+slack,120,0.1997
